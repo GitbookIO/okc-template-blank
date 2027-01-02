@@ -1,0 +1,2005 @@
+id: 78b460efc61e333fb6d7ca1c9040e88dc7a1d48c289e12ae8a991eb055c79d0f
+event:
+  event: schedule
+  workflow: testje-iedere-dag
+  schedule: 0 * * * *
+  scheduledAt: '2026-12-31T04:00:00.000Z'
+agent:
+  messages:
+    - id: 2026_12_31_progressive_silver_canidae
+      role: user
+      parts:
+        - type: text
+          text: |-
+            The workflow is triggered by the schedule "0 * * * *".
+            Scheduled time: 2026-12-31T04:00:00.000Z
+    - id: ''
+      role: assistant
+      parts:
+        - type: step-start
+        - type: reasoning
+          id: rs_0edaadf03009a97e016b35d34a746887d2827511bddec03059:0
+          text: >-
+            **Updating report context**
+
+
+            I need to update the report file based on the latest schedule
+            context, probably using a BigQuery connection. I should check out
+            the skills regarding markdown since we're writing a markdown file —
+            so I’ll look at /skills/markdown.md. I might also need to consider
+            workflows since I'm editing the report, but maybe not a workflow
+            file. I think listing connections and searching tools could help.
+            Inspecting the repository and reading the markdown skill will be
+            useful too!
+          providerMetadata:
+            openai:
+              itemId: rs_0edaadf03009a97e016b35d34a746887d2827511bddec03059
+              reasoningEncryptedContent: gAAAAABrNdNMb3KnBp3AimwN9zoix3l221euzRfx71ztS4qyHAn7d1w0T0hSzUwNtkLIxnFHhsIEyQ962WMg0eA9OgXmlAnKYphutc1l8lWu8USf-snOaGastPjU0H_t_JN_XXMJiD7PN9SQz63Ng7SbWS_Vq-lRppEFGJ73RZ8nXetudsN4i5V3MVKODHO7b2noV-HR_v5h6WpNYISPEFNPE2nDmG7adXrsJCAlaT1iKtui2UHQWQis2xhovOTn31iL5l8ckXV9ANJjEIBLniZywlKXDn4VHENtuvG9HYAB2TFrcIw9mL-SZmD6OjqID43SvdMj7cehPbZPCm-ElpwFZv9a8J322Mjz8LhH6dCkzy8x1Cs5g7Q79Nt4MaG71IIf7u1NEGwvyJ8lYVGviFNQ6TFYg4P0ttDHHUuLqjre6wFiyZP7X5YU2saZReayyZbKTU-dlyMu4OuSBrq5jm5xKvPIIpi1Fq1dnuJo0fsyInF76nO9Q6XaV0vMqM5Ggswy-7ADtRtJQOvjfLg0VXTqnMBc3yEVYLsk2I-tNfGBfKKp616gN3krFxoC_0OFs8hx4iwBSTpkrER4HVZcmSSNi-RzsPHSbCBuCGnytMtf8kZz9d0CKR8VhyRKlfAtFaxXo9aMyszPCDTwLy7mEUFxR6ZKFUeE04l-GB04k7RNxiyjoOVsLj-Sjkhz2nb0qY7FTvKjG7fVq6JFi9ewTrXbRP3bO6VutJRmfxXW4T6jLVMQR8oqug31utFlyciR0lF9ox0AwM4jCrWhH0gqnF1doMV1kRnIqX0uRq7fnVM1lIgwCwiEgV2TCG7AeCdboF4AEjIkqVbRbtE3HEKZmgdyyO6BW7GCgtQBWev4-Wez6PolAomYq0mW7kbiq2XyHIgBq6IIIzhax8lTd5SX4cVaEsyFgrHXU1xXy9sbpXwCi-gVbGZA0rxSnvJbpWtL2wzRQ3qEPHM-hoSlr3ruBpI-4XJllOCW_1jvjWOd_PFGLEw2kcBt3bJeNEKBwAPu8G2fJzqHlsW0wNx_YUYqYYyLPEPqzYSnXkt1x5xdljRv8TZxDo_ZmdNWbb6iOfFe6dJllMBaXXxynRp1LC-Az1QsMhy60ygxvTLUlql5pVXHwsp99-f98rI09iM0fcronT8ard3-DlkfUeiCB3SsRjHjsNn4dIfMkwtcfVZKI2l5dTQk66Qjo3e8UoEk-3Y7GybIGxPSyHDyF5Qi5p1g8wQVhxz_UqOJpADPGtDZLDtwf6f7fcN4OgnDzcp02p0D5HICf5mamMwrNzxDd52ELNFI1wf9JS3CNbiMpP8yyRe1DVRQ6tlCtEPS5EAGbderoiRByTxOjII6u24HX_DwPF0B6mdofEnECIobcbmoRCtby8p4T_WnIz28o4HTWE8sWHEs8n4l-9QYNsrOLmAPYS2yT1LVsebOKNTy_IlqI0fUm5SvgGaBNyCDF4E8KLDnJ2GpWKHiuMbNtCYjYYKZXLqe2amkwXMyf7GAMDh9-0G-fHLUWWABmvnuqkAECwLrPcoKgPJvYBpBpahH8CHw2sGU0xLoNkmXEReLMWg5t7NwA1YSAx6ZwlkX5FZmHqS7EhaMUPkI7_JUditRMXnWfjByJhRt32YAEXt5b0DbssvbLwPiBQNkmliQTj-ErbrBi87JcgD9h0fjsfmC9K8XzBYCZhJcwNhSEQLra-hFHXiN86W7CIypLZrwV0eOQpUatk-V5iL6_lEuW8f1MtRGCQvbBWFP6mHtZxn8ege28AVP7bwzZ5AWunBqVJDSDiF1XLpbU13rNSKV8-5EwnBqfUb9k3SXKCBZNjGefJ0MqPOxqBoyVwyeGn3N0D1z_cuxxzdPie-5jtK9cngTo_vpB5yhioDbX6-3rrjNuj7YwZaeJsT0glQLkmED_dfKXZ49lx4rM9ellpZkSpaOWUn660PsNLoFPfxYDrfxgQnI293W7QSdUVBYKn4IzmGSkorRS3QD-P4Qxt6YEyQ6z3qEcZBKJ3shYc-xGOHXEID-wX81v658apypodeHBLP20OzPxDNTxh7CANNjG3_veTq1l74l5R-IXTVFrJQx2CkefCmJyxk_j0uqRFpoXlkmJVfXnvOiUaY0I1S1t201l-VrU_Jsmk_stutiNQ7po9bJeMRUFmVOIjRaYKOfQU5sUmqYOGC3pj7xVjIrL-CR8aqcEhkRhp3BHXHKRA7x0VB-CLAmGP1O_V1qcPn_hE09M75ZSf91iUrZ51pDigRwc7UoPOIDE4jQOxXxvRfdGSKJs17538lukBDzNwKViOADhqyd8FgsRxDQ3S-hhna1jrLNGMTwEvVQs2q16uYn_YBnuqfQGas0Nk5wHT_-jmYXqxHkO_3C_rqx1tRArVSBcnR9qTCLWcoB09cy-c3OHbqx_i_lzypv7WiR9oCGhoLri0pZr0sKKmcU4D5hcg-nl7gLyme_XGDMvfFp5VCbHbs35Z0GTjSnI0wZN5ElsWDn06QQuF8RTHyQwp2d4P7zPbZgfrk83uxiJGZeCDCX6HQhFXhokB2GcN-C7IDk-EaVx1FlQmLrJWT3NVTBKA-nfzMrelIffj3QtTKRnWKOn6u5zjwoSt_ZTBx8ZXUzLkJpE7ijO-O0AZCtrwsJNrB0ID0Hx2t-ooAq8EcYS4bYrc2UV1lhHH29-ybaiITBnbeAfYBoOuJz3a_1tLaiudGAdBbV4q9Ao34ljI5Y53ub66xvAs2puw6zP4xl13PQaROpAhf2jMSFyBuMSpQDDmPTI27LTdD0cWLp-DvSA7A8SOiHW8jhZbWv5xDDt11VuZBrtvUehlEGLW-t5SoqCn7ZrL1ykfOyIvOfWs7pc9wXZ3YN5U-zpv9_BlMmbOMKwXk-qtQ5gQXoX6RnGCFFO7hg2WEzztwIwXiESHifSzvzLCtfiEZ-Rim8oURlvUvBalOuKauy_c87Vz6Uo7ejM-zBk7Jcz226wfmB2jnUk3qOCfF4xncJizpP2zAFBugtYmIxdH_xD8x4vE5bjVZIExybnemz-ASlUqL9CGB4UH3nxfrG063hURsXpNWtFw2CkzamGgCHBLqZ9Y2SCquWzCn_jjTawbm2lhXjgNVbaG7jGEraoJXLwlqiAsVBaZnR9RkN9H3_Pp_peYShQzJZr8B4Wv09Sc5anmUNc4n6PAoh3TM5oyQ605HqMNiQrwZM4N8sq8vppiP6CWws7A4zQhpLOzYH39zcHqKF26yU14HuZjOm8PPMfeHiSxNQD7c_rA6QTTzlArlJ74Dfy4EBSJ2t01GK062g4QBfxkCkZq8QNQyPR5KSRRLtKUZeIl10_svxviZjl5sbLDEpnBZh49gXB1LhZKelgVOP7oIW8sB5kDYpB2wW-hvM2fp3fi7vt5JT-0Wwedo42hEHGvWERBi2lkqWbmEhqV98FctDqlndnmh4uY4MBp7TNdeXjqc0QFZSiBBZmoAkN0D4Tuw-KraFC3ZP5LjwbwC3E0AKRKfavm-2fnLkxHxLSLXHUhGhEsh3AKwA71mBpNWrUtmtlx6eqt1ytHMTJID_V2cdSEICyMmMDSyaUKtZiQJa6Y0CAq8jLx6m-STFHDpi7Y9SrGhfWnSS2XO2UAlnwb6SDUiFm0GyEwYmXO6c2waeEv5Yaxbew0W4e0U99pvQFmAN-RXu7tcoklOgRLfCXdEOWabyOYLciBlYrzAlTmdydBa-8jfR2RCyvMC5dHI_MdAd8PHVMeiw9LDAdgmituzqNw==
+          state: done
+        - type: tool-readFile
+          toolCallId: call_52c87eb22c424e44aabe2ba6a1cec3f6
+          state: output-available
+          input:
+            path: /skills/markdown.md
+          output:
+            type: text
+            value: >
+              # Markdown pages
+
+
+              Read this skill before writing or meaningfully editing a Markdown
+              page. Also read
+
+              `/skills/concepts.md` for the full frontmatter contract,
+              provenance, type definitions, and facets.
+
+
+              Write for the reader's task. Lead with the useful answer, use
+              clear headings, and keep paragraphs
+
+              focused. Prefer concrete facts supported by sources to generic
+              summaries. Preserve useful existing
+
+              content and the repository's language and conventions. Avoid
+              imposing the same sections on every
+
+              page. Use lists for steps or parallel items and tables for compact
+              comparisons.
+
+
+              Put the page title and metadata in the leading YAML frontmatter,
+              with a non-empty `type` for
+
+              concepts:
+
+
+              ```yaml
+
+              ---
+
+              type: Guide
+
+              title: Customer onboarding
+
+              description: How to prepare and complete onboarding.
+
+              ---
+
+              ```
+
+
+              Copy the execution context's `generated` mapping when creating or
+              meaningfully updating a concept.
+
+              Do not repeat the frontmatter title as a body heading unless the
+              surrounding repository requires it.
+
+              Link to related concepts instead of duplicating them. Use relative
+              Markdown links for nearby files
+
+              and `/`-prefixed bundle paths for links from the repository root;
+              include the `.md` extension. Keep
+
+              code in fenced blocks with a language. Reference images with
+              useful alt text and relative paths.
+
+
+              ## Charts
+
+
+              When numbers are easier to understand as a chart, in a concept or
+              in a reply, write a fenced code
+
+              block whose language is `vega-lite` and whose content is a
+              Vega-Lite spec as strict JSON: double
+
+              quotes, no comments or trailing commas. The app draws the chart in
+              place of the block, and other
+
+              Markdown readers show the spec. Use `vega` only for a full Vega
+              spec that Vega-Lite cannot express.
+
+
+              - Write the data into the spec with `data.values`. Charts load
+              nothing, so `data.url`, image marks,
+                and image URLs draw nothing.
+              - Give the chart a `title`, give each axis and legend a readable
+              `title`, and add a `tooltip`
+                encoding so readers can see exact values.
+              - Leave out `width` so the chart spans the page, and leave colors
+              and fonts to the app unless a
+                color carries meaning.
+              - Pick the form from the question: bars to compare categories,
+              horizontal bars when their labels are
+                long, a line for change over time. Never put two measures on two y-axes.
+              - Chart only data you have from the repository, connectors, or the
+              conversation; never invent values
+                to fill a chart.
+
+              ## Diagrams
+
+
+              When a process, an exchange between systems or people, states and
+              their transitions, or how entities
+
+              relate is easier to understand as a picture, in a concept or in a
+              reply, write a fenced code block
+
+              whose language is `mermaid` and whose content is a Mermaid
+              diagram. The app draws the diagram in
+
+              place of the block, and other Markdown readers, GitHub included,
+              show or draw it too. Use a chart
+
+              rather than a diagram for numbers.
+
+
+              - Open with the diagram's type: `flowchart LR` or `flowchart TD`,
+              `sequenceDiagram`,
+                `stateDiagram-v2`, `erDiagram`, `classDiagram`, `gantt`, `timeline`, or `mindmap`.
+              - Quote a label that holds punctuation, as in `A["Review
+              (optional)"]`, and keep labels to a few
+                words.
+              - Keep a diagram to what one picture can show, a dozen or so
+              shapes, and split a larger one.
+
+              - Leave colors, fonts, and themes to the app: no `style`,
+              `classDef`, or `%%{init}%%` unless a color
+                carries meaning. Diagrams load nothing, so images draw nothing, and only links to web pages open.
+              - Draw only what you know from the repository, connectors, or the
+              conversation.
+          callProviderMetadata: &ref_0
+            openai:
+              itemId: fc_0edaadf03009a97e016b35d34c88b087d29539dc85a830e195
+          resultProviderMetadata: *ref_0
+        - type: step-start
+        - type: reasoning
+          id: rs_0edaadf03009a97e016b35d34ead4887d283ea8e14ecaf10aa:0
+          text: >-
+            **Considering concepts in markdown**
+
+
+            I need to think about the concepts involved. Writing a markdown page
+            can be tricky, especially if there’s existing content that might
+            include frontmatter. I’m not sure if it would be relevant, though. I
+            should remember to read the full concepts to understand the entire
+            contract. This feels like a good next step, and I’ll make sure to
+            explore it further.
+          providerMetadata:
+            openai:
+              itemId: rs_0edaadf03009a97e016b35d34ead4887d283ea8e14ecaf10aa
+              reasoningEncryptedContent: gAAAAABrNdNQKN6XAhzwAgw7UbCHoIm9m2bAHKA9emwEjjaMoKD_H-4lxyL5y4HYPRBrwcK7MfP1_7MbKHs9LKlukTPkRT02WSVUQK0u_BUOp0yIybHDbhPJefh4tt0WdCORHSm8hEOZVNX3JWCMGo66mnT7tXWsq_a8jz8aaKBzqY1IwSNwfETcrN-yQxpyOqx3o1VkUjis0ZcLmWgsnS50wPYrdx-poYRMhC2x-4nCCrvuQIRQhToJLGGwN2sIbkLKM0JG7BcsjUY1UzY_ch0Hw1HGbrG--HmkUO8G7P9jivJbaSLxYuFXfqcYgL5wHmcwQy339PsNFINUH_mcI0h0BYvAiJQmJBbIPHr4cLDKpVEPfTP-jY9uI9XnL3VWeyvVWI273DJdIEqfwY0me5VREWkmgLmYOQU4wDl1NPcEoGMfAJmfsTYR641dQ0BudrM2D_RthsJgGyjjni1NT0yqxY7j9cEPog6OdJzPA932nSqFU3OZ60kP2yc2wovcwW4_eZWTJ1PxBcesY8BviECVJFRonkb_CfyNtTHbVg_6l-pgHaZiSt2xLxqXePa4exO_uUUPG2p2_B46oe8VNPl92NsskRU8H5vYXLMga7E84PCi5QMuKuxPSyDCe2nh6Oaec0Pz-qbrQwpInoADHlFN0ctpjwqPhpstxNOHUaoIf4bwMtID4YOR2uz9dtG4-OYLLf28Ji8771z1mP1tIUHrbg-NSBQloLaksoEUpcKG69DMDyBuw_MHI3tFV1ZoT3Q1wrSVqPlvtBHVeS_S8qx3_bBYTeCcAyiH29znDazwYz7FccA2xT4D7MiYZbMLyxs9yGA-X-_EiFuuUk0QGyLdPrHlyW-8coRJQfn5YzwYKH-7YV0sAzdq19D5xeHi9RZ9lgU1YePHK5BmY0JvmZNQKLh3J9wfxAgZUnQhtdMBF6ATh7lZqYx50jnWjYXln0alw7hln89j6txW77y9im6TIB85b8dVILH9_XDoWLedJcY4KaM7KM4MT2_ZDUVdZ2bxto_bb2SwPCOcliU7lgmKYjrwnPPtDT0VADaUihbB8JjACEZPlQ0xooLKG8C8Gajqkxb2H_P90b7gfSH1IfR-yzF80UDTNQdkh3U0i35IIwne80LPRhIANfcdDnbe6SzCeTM3BCsdqxkwX6VWrGVUjfHc1qsQAaac115TmuhS-QIFZHcwZmUgN4lpoe8PaCGM1BO9_4mY0DcyOh5665Az-doe52cKlQdm7Ud1FWaNU8RfiKHHrsOjjQgJeKu_R0E0-IyrvyNYKT5FFmujl6e9-o4-veSaSIXYTLrZDmtrJ4Hb5UuEYznklXFOgKiHYYsW9HT5xzsmprzinNvuc6_FfKF3-iGoxUvmD9sICAEhh1eH2rwsLM6LiOJYL0ewYKbEjtg4bZ1hEDvOiGPpUNWNtGY0MVzSBp-r9spt6MneA5h4vWPjPAY__oVwwCK5YW0hyhoNkQr4qOmEPztUhFpOct5Kx4vwNjb0uZf6mYDuNBq7FTc8D8ZzeqfESEYPGf0DQSK_ai7fyAm--Ip_qocX39E6tgMmpVi4_8gDvAl8u9wJeaP3_qDlmG6NZlxMAAMiRjpUyBTlMJCgR86n3rqk_u-U_jc4LToR7H9mCZim8vq2viRj6l7YIQ5K7aJdZUnw_ViMRqUAVZBe8JbzSpUcmtm1dFScMZc3CfiveSFPWvkF7nZWNKl6G70jLAznEemz4lahAb9-kHg2dOsE8WQk2ZtSvmmAg5fpTfRQydB5MnJlDKKJwkRuZfCPVNJz4YKLFNejdosyd8BEb_p94abee86Bo6_RlnqE1n1EstWvhZcBWQDrQjcSzge-TVMUARCGoxmkF5sO92T1qf6Y52KFYSFEaEPIpL34ZK8647O2KDdhKYKTFoRyMtJv1l6uMJlSHu2mLm2WX6Sxt_qUT6W6vvnKRxbr9vxZkhnNzn_bfdRxYggotgkBW7ravKRS7pTpjSOnkSFj124YAccudg_NmbSsHnQLxZrfFtogkTIR3mjUnGoZUnswtIgXwjcii8gWql7JkTMKcgFc_gyOAM4eWRbRHNFgaAYK_1P4yLl8IlYKUZtb-vLqwdw9hN-HtmF_JBduKBoqmiwDpayycW9GBuj1tVxLD_F1cZpIcjX5XCC1Kry0hTV9rA1MMix3CeUQBHsXATVh_sgoBKwt_yKMlUj0s2IneLxINt5ZHce04tx8zkQ1H3a9GUnREPFtA4w97K6YJVSbJUhOSUqkiMXePd0zPGL7V_u0j9UGzaomDX1W7s-ec4EE3CuE8QTGpGqsOY_T3KoPbbXqUFKXN_BLmV4ZiqFxHfgatKfnsuVZOyKGuWDIl6Etp7Tp5BMDa3XAeKhrBovBcVF2YcZzh25wC2nJJOelwB_dtPS4OqsUAL8MP_jA1ZL316loesm0yGKpPvJLlSxHEV3yqgZR82GTCEUPXjinsr3exftUz7eYo6_UERRuSwbuKysc4jevJ5Fgd3mzFL4HH-ShAdSLazypIRSn2fZbnu7LBqCnxHpAE8f1Jev00UW_hhpCVttixJqLQDo-ekngtRixlIPPhk8Yv42mCPNN-m9gP0pG8RQNQxC8c1S7v3yjb0qEWPtn_nmQS3eZ5AdNLeQQHXqPXb-PPFdYwTPzlHDIpAsFMets1ggrWrDZHA4cCJuOzAzafcn4_E_HeQYEBz3jSbOqlE7hPYTCscBJ7N68fWd3MDsbihbZG5MR1J25ezcLEawltINP4JNa_6vcMs_GZ1UuL9q-jS0Dt5uJEcj6tRw7D_VHTkdZMF_pdQ3sTA3boj5va1BTqfwqAWwx4AG6Bkcd7P7COEcwZYPhtgBdee_-nrjmId9lhPhGYMAf6mPEZ1XRbYhY7ml_d6Wqu0TL3kJDMZCRACiovsPh0qjZEl7UtBz3p8laVcTEugMDRgcTM_Y-WpT0TUkx7CLfNOwv0KNOdnOLjBGhDfnLQSMb0lnFvybjCSaZjI1NSSvolUShuwHzp_dYcmJqovYOL4sy8dgE-Y1YQ-3Re4vvsNSQ2rh-lUcjPyUyx0nGFC6rHKS4DaUgnySV3bq3prjLEILPS2IRN0_RJwmjrP1-TatDeGAlsau9zV8cBuGf1qMPBTHan1LRa4nrmCgHo0tbzy_6Y9VvALRfDQ8-py5Cmd_S9mFse_AArfH-BGkX7TAJFldScD_z-qgAHlOhm2iRufPKjKywDZANiB9KviTxaeaJCEf6fU36Jd1r8N2x4WBpLELqVlj7JDz2ThkrFm-XLBF0L30GUpgxWFs3TezRT3GgHIuYm8TfD3KKjEDG9NvH3ID11OvfZzDg7079EaWHDkeiyWqr-dwu5mG7OKeuK06n1bRS0hs7zILn1KYk-EzLlIstELY5EbCGzKfyJdkA
+          state: done
+        - type: tool-readFile
+          toolCallId: call_dd4883270d844fd0a5b0032d54f7b0a6
+          state: output-available
+          input:
+            path: /skills/concepts.md
+          output:
+            type: text
+            value: >
+              # Concepts
+
+
+              This repository follows Open Knowledge Format (OKF) v0.2. A
+              concept is a UTF-8 `.md` file with YAML
+
+              frontmatter followed by a portable Markdown body. Every concept
+              must have parseable frontmatter and
+
+              a non-empty `type`; `title` and `description` are recommended for
+              human navigation, previews, and
+
+              search.
+
+
+              ```yaml
+
+              ---
+
+              type: Playbook
+
+              title: Clear title for the page
+
+              description: One-line summary of the concept.
+
+              resource: https://example.com/canonical-resource
+
+              tags: [sales, onboarding]
+
+              generated:
+                by: WORKFLOW_SIGNATURE_FROM_EXECUTION_CONTEXT
+                at: CURRENT_DATETIME_FROM_EXECUTION_CONTEXT
+              ---
+
+              ```
+
+
+              ### Required workflow provenance
+
+
+              The workflow execution context contains a ready-to-copy
+              `generated` mapping with the exact workflow
+
+              signature and current datetime for this run. Whenever you create a
+              concept or meaningfully update a
+
+              concept's frontmatter or Markdown body, copy that mapping into the
+              concept's leading YAML
+
+              frontmatter. This requirement applies to both new and existing
+              concepts.
+
+
+              The result must have this nested shape, using the exact values
+              supplied in the execution context
+
+              rather than these placeholder names:
+
+
+              ```yaml
+
+              ---
+
+              type: <non-empty concept type>
+
+              generated:
+                by: <exact workflow signature>
+                at: <exact current datetime>
+              ---
+
+              ```
+
+
+              Put `generated` inside the opening frontmatter block, not in the
+              Markdown body, and do not write
+
+              literal dotted keys named `generated.by` or `generated.at`.
+              Replace the complete `generated` mapping
+
+              when updating a concept, even when it already has generation
+              provenance. Preserve an existing
+
+              `generated` mapping only when the concept's content is left
+              unchanged. Do not stamp source files
+
+              that you only read or non-concept assets that you create.
+
+
+              ### Concept properties
+
+
+              Before choosing a `type`, list the values already used by concepts
+              and inspect direct `types/*.md`
+
+              registry entries when present. Reuse an existing type when its
+              meaning fits. If none fits, choose a
+
+              new short, descriptive type; unknown and repository-specific types
+              are valid and do not require a
+
+              registry entry. Use `resource` only for the canonical URI or
+              bundle path of the asset the concept
+
+              describes. Add a few `tags` as a YAML list of short strings.
+              Before choosing them, list the tags
+
+              concepts already use and inspect `tags/*.md` registry entries when
+              present; reuse existing tags and
+
+              add a new one only when none fits. `generated` records who or what
+              produced the current content;
+
+              `sources` records materials it derives from. Every OKF timestamp
+              is ISO 8601 with an explicit UTC
+
+              offset.
+
+
+              The optional `status`, `stale_after`, and `verified` fields
+              describe lifecycle and trust. Set them
+
+              only when they add meaningful context:
+
+
+              - `status`: `draft` when the content is clearly incomplete or
+              awaiting input, `stable` when it is
+                clearly in its final shape, and `deprecated` when it is superseded or no longer applies, linking
+                to its replacement when one exists.
+              - `stale_after`: when the content has a known shelf life, such as
+              a dated plan, price, or metric.
+                Base it on evidence, not a guess.
+              - `verified`: only when the workflow independently confirmed the
+              content against its source.
+                Writing or updating content is not verification.
+
+              Producers may add domain-specific frontmatter. Preserve unknown
+              fields and useful existing metadata
+
+              when round-tripping a concept. Preserve `sources` and verification
+              history unless the workflow has
+
+              evidence to change them. Use the provided workflow signature and
+              datetime for `generated`; do not
+
+              invent other provenance, verification, actors, timestamps, or
+              canonical resources.
+
+
+              The workflow prompt takes precedence over this property guidance.
+              When it says how to set a
+
+              property, such as which tags or status to use or to leave one out,
+              follow it.
+
+
+              Before writing, search for relevant concepts and inspect exact
+              files rather than guessing from
+
+              filenames or snippets. Follow Markdown links and explicit `parent`
+              relationships when they provide
+
+              necessary context. Bundle-relative links begin with `/`; relative
+              links resolve from the current
+
+              document. Broken links and missing registry entries do not make a
+              concept invalid.
+
+
+              Use structural Markdown suited to the material. Do not force fixed
+              body sections. Files named
+
+              `index.md` and `log.md` are reserved and are not concepts. Do not
+              create new `.markdown` files;
+
+              preserve that suffix only when editing a legacy file.
+
+
+              Before applying a patch that creates or updates a concept, verify
+              that it begins with `---`, has a
+
+              closing `---`, includes a non-empty `type`, includes the required
+              `generated` mapping, and follows
+
+              any applicable type schema described below.
+
+
+              ## Optional type and tag registries
+
+
+              The repository may document vocabulary as ordinary concepts:
+
+
+              - `types/<type>.md` with `type: Type` documents the exact,
+              case-sensitive `type` value named by the
+                filename.
+              - `tags/<tag>.md` with `type: Tag` documents the exact,
+              case-sensitive tag value named by the
+                filename.
+
+              Definitions are optional: a type or tag remains valid when its
+              registry concept does not exist.
+
+              Inspect matching registry concepts when available and reuse
+              documented vocabulary when it fits. Do
+
+              not automatically create a definition for every value; create or
+              update registry concepts only when
+
+              the workflow is explicitly organizing or documenting the
+              repository vocabulary.
+
+
+              A Type concept may contain a JSON Schema 2020-12 definition in its
+              `schema` frontmatter property.
+
+              Before creating or changing domain-specific properties on a
+              concept, read its exact
+
+              `types/<type>.md` definition when present and follow that schema.
+              The schema applies only to
+
+              domain-specific properties, not standard OKF fields or okc's
+              `parent` and `schema` fields. Preserve
+
+              existing properties that the schema does not render unless the
+              task explicitly removes them.
+
+
+              ### Defining a type
+
+
+              When the task calls for a new type definition, create a direct
+              child of `types/` whose filename is
+
+              the exact type value, such as `types/Customer.md`. The definition
+              is itself a concept of type
+
+              `Type`:
+
+
+              ```yaml
+
+              ---
+
+              type: Type
+
+              title: Customer
+
+              description: An organization that uses our product.
+
+              schema:
+                type: object
+                properties:
+                  accountOwner:
+                    type: string
+                required: [accountOwner]
+              ---
+
+              ```
+
+
+              Add the execution context's `generated` mapping and explain the
+              type's meaning in the body.
+
+              Instances use `type: Customer` and the domain properties described
+              by this definition.
+
+
+              ### Standard properties
+
+
+              - `type`: the non-empty, case-sensitive concept type. `title` and
+              `description` describe the page.
+
+              - `resource`: the canonical URI or bundle path of the asset
+              described, not a list of citations.
+
+              - `tags`: a list of short strings; optional definitions live in
+              `tags/<tag>.md` with `type: Tag`.
+
+              - `sources`: a list of mappings with `resource` and optional `id`,
+              `title`, `author`, `usage_count`,
+                `last_modified`, and `usage_window`. Use a source's `id` for body footnotes when useful.
+              - `usage_window`: a mapping with `from` and `to` timestamps
+              framing source usage counts. A source
+                may
+                override it with its own window. Do not invent usage statistics.
+              - `generated`: a mapping with `by` and `at` for the producer and
+              time of the current content.
+
+              - `verified`: one mapping or a list of mappings, each with `by`
+              and `at`, recording independent
+                verification. Generation does not count as verification; preserve existing verification history.
+              - `status`: `draft`, `stable`, or `deprecated`; omission means
+              stable. `stale_after` is the
+                timestamp
+                on or after which a concept is stale.
+              - Attested Computation fields: `runtime` is required for `type:
+              Attested Computation`; `parameters`
+                lists mappings with `name`, `type`, and `required`; `computation` points to code; `executor` has a
+                `resource` and optional `receipt` field names; `attester` has a `resource` for attestation code.
+              - okc extensions: `parent` explicitly identifies a facet's parent;
+              `schema` on a Type definition
+                describes domain properties; `icon` is an icon name or an object with `name` and optional `color`.
+
+              All timestamps use ISO 8601 with an explicit UTC offset. Actor
+              identifiers are producer-defined;
+
+              preserve unfamiliar existing identifiers instead of rewriting
+              them.
+
+
+              ## Concept facets
+
+
+              A facet is a separate markdown concept that presents a distinct
+              aspect of a parent concept. Create a
+
+              facet when the workflow explicitly needs independently addressable
+              content or policy metadata; do
+
+              not split an ordinary document into facets only because it has
+              multiple sections.
+
+
+              Store facets in a sibling directory named after the parent file
+              without its extension. For example,
+
+              facets of `customers/acme.md` belong under `customers/acme/`:
+
+
+              ```text
+
+              customers/acme.md
+
+              customers/acme/financials.md
+
+              customers/acme/financials/forecast.md
+
+              ```
+
+
+              Every facet must declare its direct parent with the `parent`
+              frontmatter property. Prefer a
+
+              bundle-relative path that starts with `/` and includes the `.md`
+              extension:
+
+
+              ```yaml
+
+              ---
+
+              type: Financials
+
+              title: Acme financials
+
+              parent: /customers/acme.md
+
+              policy: finance-team
+
+              ---
+
+              ```
+
+
+              - A nested facet points to its immediate facet parent, such as
+              `parent:
+                /customers/acme/financials.md`.
+              - The directory layout is an authoring convention; the explicit
+              `parent` property defines the
+                relationship.
+              - Preserve `parent` and `policy` when editing a facet unless the
+              workflow intentionally changes
+                them.
+              - When moving or renaming a parent, update known facet references
+              in the same change when
+                permissions allow.
+              - `policy` is currently metadata for a future authorization
+              system. Do not claim that writing it
+                enforces access or changes the workflow's actual file permissions.
+          callProviderMetadata: &ref_1
+            openai:
+              itemId: fc_0edaadf03009a97e016b35d350458c87d295efc4036e38562e
+          resultProviderMetadata: *ref_1
+        - type: step-start
+        - type: reasoning
+          id: rs_0edaadf03009a97e016b35d351b02887d29e46d0502c855a38:0
+          text: >-
+            **Inspecting repository for reports**
+
+
+            I need to inspect the repository to check for any existing reports
+            and understand the scheduling context. I might also need to locate
+            relevant reports and the data source connection — those are
+            important pieces. Searching is definitely the next step, and I want
+            to make sure I've got all the necessary information. It’s essential
+            to lay the groundwork before diving deeper into this task.
+          providerMetadata:
+            openai:
+              itemId: rs_0edaadf03009a97e016b35d351b02887d29e46d0502c855a38
+              reasoningEncryptedContent: gAAAAABrNdNTBNfujVzqHnSGi9afV5jLqeZa4ehjVQlacej7bB3GaoKjKwhvoSBw0LXQfZC1aZT5uJ_WR24b2IuPyH66GUjR_ZFEy-IZXXTCz675nBWWA7AK1lQGbXpb_ShCVeh768A493zfkt3rYT1Pa5FUAMZkgdqITs1iu6oFA-8wRUuqtPscmz8pmy1BgXsvOkB-YmwP_WJqJ4lKqRjziQ36sTWjL2KFXcGepCZq_jg6w_OTTd38LcOKZKYVfGLlFUH4yTQz1h_62WgtMFD6Wr9NFp4YZqm6Lqisn_S1IrF-ehWry9IPSYBIsX0j3MOEyhP6Tbz7Fm4eD8LaUHSi_e--3ufcfic1Z6-SZPbFBQzCWduHqwQEzhN0iCindrbOumVgvdtPl_hE3qtx1wAU9Eqid4e0opO9pa2qBIpaeCppbNiOV4ZJnTwpIz1N72KtVdxKiM6wPyolUc7PX3H95DHr8ysgzx4MfNp_xFLpMdg2GF81zOrsF35_GEvfE1h-_ogR70-ug7rNFCgSmHVxMHgdwzqQF0YtNI_Lw5uTZMsGtg3TC2o_NkpSVNofi0HUcLrW1OXXXnU1iEYlleo8IJiw9fVtl7fYu-oayXPAUVhKEPtInm0Cafj3PFdq62rEmckv1otzGOLmkrvqvypFKTmL3PmZxnwNT7KuF8IFmNhrP-9sEmL68iAOSSdZbFYkt2DxPsQx-LQ5ikDBMFUpjb_wtpr-sfUC8lGCs2X-zF-lpRS300Lud3ecngqLlnTHlFW8a-0rOU_lSTaxCr2qNzLT_AQ24CYmu6_HoKlv2ya_jyga1PQPtpVsQ6yDF3Y_eWVhe_83H62FkNONqyQHdNUgiDrAgdEz_EucoCVsFx8GyOd4PDSp0zOhNPSN-wiRigKuhTenjxBq1oJohe2Gy1DUw-q99EToOR63fXX5zH4rynyiCbmttVmOGrRrD5wgzdrxmK05a-_qlBw-dY7pimQ-nL1RY1lckslJ--Q2sedBwb8UtAdrahXjhas3cs-0_VpUJ-0h9uF67T2hbvaUjepMEmIYnPcK0jaqL4OQtF23z9qybVX-aTNPsUdM89lyjVu_wqXFeU49CwcvF3O7-HDhNFJ2XRkHkT-1ymN6pNK2uLbNUX8S1Ev-4nAAQ52TdTbuc8FPU4xKxZy6m8iahKE0Ld1Y9zs7UQO8JUhvcwl9129BqYR2Mf5Zq8UPmgVdQuaX1gHPRKldQBpetW3JzM7lctdGw_2G4fVoL_UI_uaP3ilQWu6pOL-rKhqOO1ZDJyNRXU-45DvRCH3EOUSYLCTWsfo-dma45At4MgGJprMOs3jHznINoTqXZIX9Mim1imr1Z0bGCotvI6AQZEPCogiSv92Q7gvQVIjIGVDVOd5SHfsH0Y073jvhJ2h2XUH-YcV-l9tjMN6-FCcjs7a7UT73smzJ5jBnFI223nrE5R1XZ4xqq6kByqGUULjSrAcEmQT5zTrupyqB4lqDIjmp_geSvH1UPHJQFu2kd8a1nEosr9eR3opp-ZaNJB17GA-6gh6B2lOVdyMAhFOCy8Nxbd0EDFw-ouD8jQA2coh5e8RNg7N2npOrxcn_cyCFaSZ9CYumu5WhUTO4y_Y6gdp4eH5RqlZhjwMztfbswIHElfa39R-3YcHdRJ0wDeH_fN9Oi9Udt7YfM_A-OvV38xbNWJupd-u9dqV2kd9fRocEguvgaPEoDZ9mDMyvbNgnzKfm12pYLlEfk39xuMbWhfW_HasU8tMBmktiXNyLRrBSL1WGLqcmnBRwWM2Yu9MquVu1c6XciD7a4nGpLyqGc-H2mKXtWSBaOjDVI2MxJamOCsGo-vWSF0m1YOjD-uXdoMpYzhTaj5Ttmqe7ofyD9-CoEjQ8-zEMwVXER8WuG1KgVKw-O6VJRvEgySWKu6OsHCiO3XH7XvnvmgT3gBXRCHbuvpKHPGQXYnZaGLhLdusipfOb9yD3k0lKhPz3KtkjoOtfxXyYCcT2NL7BcIRv18LfmG3B6TkuWyezx2LCrAfbVMulpAa18iIhOsGY5A7PrZUxDIvKrY5_XPA_eq0VIHmOxXXIu3S2VjQhL0EeRSxZfs_NdO6CjcM9jCNXHAV8bgTDmMmXyGuJ3HDnpGj_QKMSGpuTKOqhUXnQXkIZ6nB-5hdVwAAdhmJUVByzDYA6AdylwYNTt8-Ef0yZqnebyJxnTmGlBE949eIMTo9A-g55EWdD30fYyJKCCWk6H_TG-rPVWJtToPUcXHvio3UZWtrFWo53AkAZa23RhkrW1kplEpwnikJDgeaA2EiXsibN_eRJTEnZtpVPQU3mfRsZG0fSte6UGuVOMtvjSzJEt620ZJmWWpVlMqdxSY3abViR8271nKcYj_icc5NmA10JHUve4jqXGICw2m9aAp7eMcAZiD6QMFbNgV6w9mOAQ6it9CQkmv2v75qm304YnTad1meb8TOehD6SVzCWMrvH9_nBfzT-0cPkUOJH30LfcfuuwQE1mkgyJhTFFbROUvwx1zS-69JmsDi-2dtsOZI8v2dpwvnQk1ZaMZFqCqN7-7CxsQSdZCsHsYZfHsR-aNSY9AKmZicPrwVnc0pis3roFnfs5XJl610zfr9rgCBKD1tVTSp-KDpPp5IgYfLnWlzTLID6xRZKcdA2QQuT0DqArRxTUsmVH4KhKN1of2Z29--jBSjWW7zYLVGyqu6PR2MWBAO1mDewi_lQE56tlsGx6VZtHD8-Vjsx3_3YHwthovMiHstA6f8ohFNU42W5Pvykae-iZjW2xRxaS5dotA7PgneytnbXMsII_nt5K76J23rie1-T3672E_msjXygyvWw_C3ka7GjZkHh63qMtyjH7TP62MLDqWhm2EERNBibd4AeM0XrydThumQ78qOQODcOQouNcfpElqKAEO1F6AUtf2UR8Q2cQ97PaRfhJmLbyrzAqN0NoezQvE5RBj3_XTfvyF3AKLm_b5QxYecgsAGR0LwZcXI-oLCH0oQ2FrYlaMEAMKVlssAaNKNyFES8qrjiek2wO_BrFwgINNYoDwzuIQq3khsXnfDJgmMbTH2eDPBE6QjEJsNbjLBlEt-bERSARVNqNrmC7EDJUpzITS4HX4js9T8hYE9wkG2TYVEWCl6-KGqtIsGFFpobysQGamsPqDSRbXPUZGeKroAEqgL4K5wDhDCHck0kjw9Jek4S1ujG5UDfpsD4gqdtP1nqNb3NATs9Whgbp9vR37ErsKBi9y9QYwHeOYzGu4-fCRco5QlTWHEK7xUjUnB2K4GGrW0nMcP-4Jdgw5RCxVbkA8VmvrI-LQojCjI9EQvvT_d7a6hG-zSxzlJGbWARH1waFR3q0QUgsEB6RUAeR8f74S3NCvVR0jFlaxYKjJoeDbBlyrR9o7yE6aXKzrGK8EUKZWOCbuM0S66deu0UGo4R2U5DQs7ElBB2vBY381XhG39guUtIFQrkPBG1r7bJErnu06A4eqsdaUGXgKilAg==
+          state: done
+        - type: tool-searchContent
+          toolCallId: call_b99b88ee970645289fc48dcad55ba69a
+          state: output-available
+          input:
+            query: Viktor issues OKC
+            limit: 20
+          output:
+            - path: /repository/reports/okc/viktor-issues.md
+              properties:
+                type: Report
+                title: Viktor issues in OKC
+                description: Latest status of OKC issues assigned to Viktor.
+                tags:
+                  - okc
+                  - issues
+                  - viktor
+                  - report
+                generated:
+                  by: workflow:testje-iedere-dag:backend/default
+                  at: '2026-12-14T22:00:10.858Z'
+            - path: /repository/README.md
+              properties: {}
+          callProviderMetadata: &ref_2
+            openai:
+              itemId: fc_0edaadf03009a97e016b35d3538f7887d28fae8f1bd43f3da9
+          resultProviderMetadata: *ref_2
+        - type: tool-searchContent
+          toolCallId: call_ab033d02943b47ae8c4cf6bc1585d4fb
+          state: output-available
+          input:
+            query: reports/okc/viktor-issues.md
+            limit: 20
+          output:
+            - path: /repository/reports/okc/viktor-issues.md
+              properties:
+                type: Report
+                title: Viktor issues in OKC
+                description: Latest status of OKC issues assigned to Viktor.
+                tags:
+                  - okc
+                  - issues
+                  - viktor
+                  - report
+                generated:
+                  by: workflow:testje-iedere-dag:backend/default
+                  at: '2026-12-14T22:00:10.858Z'
+            - path: /repository/README.md
+              properties: {}
+          callProviderMetadata: &ref_3
+            openai:
+              itemId: fc_0edaadf03009a97e016b35d353903c87d2aaa1ab41a21d0fc3
+          resultProviderMetadata: *ref_3
+        - type: tool-searchContent
+          toolCallId: call_fda46975f352471fad93430105aa64cd
+          state: output-available
+          input:
+            query: OKC project Viktor issues
+            limit: 20
+          output:
+            - path: /repository/reports/okc/viktor-issues.md
+              properties:
+                type: Report
+                title: Viktor issues in OKC
+                description: Latest status of OKC issues assigned to Viktor.
+                tags:
+                  - okc
+                  - issues
+                  - viktor
+                  - report
+                generated:
+                  by: workflow:testje-iedere-dag:backend/default
+                  at: '2026-12-14T22:00:10.858Z'
+            - path: /repository/README.md
+              properties: {}
+          callProviderMetadata: &ref_4
+            openai:
+              itemId: fc_0edaadf03009a97e016b35d353903c87d297b4cc2b42fdbaeb
+          resultProviderMetadata: *ref_4
+        - type: step-start
+        - type: reasoning
+          id: rs_0edaadf03009a97e016b35d355f0f087d29dd44784ab305812:0
+          text: >-
+            **Gathering schedule data**
+
+
+            I need to read a file and possibly examine the latest schedule
+            context from the repository. I'll start by searching for the
+            relevant schedule files. Inspecting the README document will be
+            important too. Additionally, I need to gather data from the BigQuery
+            connection or repo to understand what's available. It might be
+            helpful to look into the bigquery connector and list the available
+            connections. Let's keep aiming for clarity in this process!
+          providerMetadata:
+            openai:
+              itemId: rs_0edaadf03009a97e016b35d355f0f087d29dd44784ab305812
+              reasoningEncryptedContent: gAAAAABrNdNYV7jdqxJhSsjv8UgDoubavg-cMUDdhg8HdMnPrhSwW0YoGFEAK0Os5qyL40mA0X6vJSziPLtIXODT4LvitolLj4tL_cnpW7RxqSWRJZAnpKXQJxItVPH6CU7rvb5LakdeCwQcpX-ngODHZtMwLhVQMPDVTRwbt8djAKxgCwmx66UVhM_tJqAirsJN4Hkrf5i8Ip7NvMul7p3q27w-rzDPI4EXU0TffJDWnOHlFqvuZNxWL87ng5QRv2pTMN9uHbSQ9e3yiZtdwYt-XPST5FnSWK4CgTNQW4ewy3hdnwEV4hNZlxNQaDtO4XIotPmiMfzHlbRdmtwkSzRBkuwMsruAX0c2JEVlDtrwmicYz4GCx8FYSO_YeHwXokDanROXYOP3rF9fdnH3lwNRFcCBkuP-Cse0kJ0nsnuuNV8fsb_9qkZgJbeWBCCI7tOTiFum1vCRGYHy-uwzlWIGJrDJlpPDBhh2-zNbG0lAvqUTWZmqS-KJvvlsJjeLesUMdqRz_3v8HF3X-D-oatTWqHe3HUDVY1_HCKvdQ6HiM0Ug9_VnfrmAOEHGreamtxr4MKUQsziFffUcgj44vYDz5eZUMjLJWjwYIdbrQl7nHv1ixFpd2p5XWzBX3vmMBHDglJbmLp7MBzVbpdqLobiLl4CzBgYzFpXYIu8Q7HA9KDx8rmkhCS-PGPelBISy54F1a31tsg5sWQxnmGuFukHVS3dquKtXg9RGw6oXzhmEfvUxf4d6eiBDKmNQd2rUppr20S4a9Ig2qozFBYnMmiQZZ6zrnTM2FkuPtF4AblFquPdKNXUpo7EADbAC-vf6jlVyHZYBJKSMgMwYn1IuAInuaKmNE5Z9PqfSPDt7zG8v9C2wSWHEDnX2Oh4BdqU2d9oyJuAFpO95_Gm6yzbqaXPWhvRGUi4fub8V1iq-wpDLyEhz7K7LCe_PycSmFvJG0D9-LD3hPmTCtpepBvtH5e-MoLW4c4ioCYOKNmGLrKpKS5eZPzjwR-YBbwNUuHjWIagzbedNbxT1Wesy1jhblTHermt07KBVP_4VqrcBJxEtjozjNkDk_lUMdA5b6TTrC_lKjcbaFFBa0hQqJfDDZDiUn1o2N45zhhZ-iMdFWBvlRb0G0yrolNA7uWbrdlstfiI25MKlz2CxXCju1zjdjCv3WSpFsQbwFnjZiIsQPb2iFUHfnwDmviKFzsFv9bpTaLuGIWLkpJFjf8RWHS5RppOlsUva7yTVYNlPDthRzYTIoNiG8v57rOxYApwJAKYSeHTO-awX0VqjmAJHqpLXuLXn-oKSchac0RWJI8Sp6D5B7DyZnX8Z4gnOM9x_7ekDgNtVeUctcsaQffRJ547rpnd1agjViVhDBfEpM8tpNaJxXrkqkZy22LuqNBbcR_lG1UPR4gIN_Rw84ZWOocjPsgorhOeR0VuY9ZkLho4PrqemLpE5Z2msi8sGl1On1rB4fku3cEdtn3rLWNa92Zf5d8P1cMmeycNISOokYYEo406spbSbmHksGpDQ_Upe19nijeVfDwjdDCj3jkcCB9Ohs6xO8uGY22QVgjjFnS3v7sb6N5z90oz6kAxJbKSq7Q_dZFdQGUxn_U0-5qNgJADjlwPpTic8nZ4R0aOPqt6MGFPkgvQOPHZLEVGIlatfoc-XbAcV9Hmhwtq-6h8Eb-h7fVcmyYXQVC0RPwtD-CPl0D2R_pwJpX7th9wDm0Sw1cPRFXZBMDJvHgwlNPboHrcdOmI_woiKowf8EdO1CllSk7mD4MVM50U6S2NgacwtrSKXXxP9GqFjJBipwcPtLG032C_f-5mMBfLZb0qYA3p8V3VZHkbVAKnDYK2W0v7GbKL1x4ObW2vSOPCMq9bg3tzS15E5AiOvnn_ENxcCym55roWsOvTIMnCcIp43NJukYskC8M5qV9ZTo26zFWCig8MenQ7rgle32f5xICmBaNdDH6oef_WjXaTDVKN3s4m20ypkl-I3dv5xeinwDmLQFGN0hnqWQ1tGnMgQX5gjN9xyjkAy8UeKegelwMLWNi9qm9lKjtej7qiOei-nuwGQQj2q_jN_1-QXelxvLSBn016sovEJorm2zp_DBALYCmE2MCeRTLjYLch599AOqrxJo3y3WzrjUrCC3BIgXQb6gojYMgX5XCnYmNw3OromIFJXtuVqfE87dkLq2mgaxpDL0H6kqlnSmsaEci2Y8SPJ5zFmRrxgSfprkpKUi1fxqMSQKCYT928S4aJgyjC0Q-FwwUzUsooss-gcUiVnkevTUFMhusa2gE_5W0MXWPdO6O1zktGJlCsX09iyJ5PMmylGFQiyRrlh52Ehi_ftp6JnZ2xUHZSndyJa_HePePMqWBmb5TiMf3CvD3a21URpQeIiIpMxDm8EAHfMkvgcLFNUQsQ81lnEfHLzYhEETxNL8S_mBmdDhQy3SxkQ_9TQuantKsFxpMcF6BCRs_7vEV7cJfthHzx6Wp6hU3zylTWO--y1fZHlFQEhUN8kPfpBAi-MQTCgsC3X8uiN6u6zmqJvEw670DHbT5-60Y36YXP6h0OEmte6qV-3N_dyOJl7Ora8sMj3nY5ZR092lnXUMCT_KJw6BPOUBQOh-fTvutCeS7KS4dkV3Luok8DQ8ctHR7xo8Iion7QN-enlLaPQmJ4bnXIHLb_z9SLsY52k025DSUkAO69ub1wYYyLZFYHtE9PfCz86kiWalX-uc2SslCITecFuRfiwamV4JKKg0bWHLWXYr1hzjJEsESYxWvRRbf1_32wplu5Oe9pRWgffd9Htj3t1pYc9EApzyzTDPANS6Suqy_ASbiOIApTTmE7wIKUQohL9Q6ek9EvTzowazIJ5tdLOvnls8GBMHpPwkAOfcz0jFIPW1uFBdDl6zMmcTebK0ZHV4dtrzGEX71x3qv6umiy56FiUdxXgbA9Aq2BFI4LgLGsphnPuOAtKbDEsGeGjY70Yoa2L8PoNpcRplsOHz47cMFSYWyuLFTG9FUsv5nrQk_mEhwPgdyKsIOIIBxk_KyDTdmAkOvxq6z-lBe1DV6lVhQUJc3lF-isKWdKipEk8qXkIYyY2WAiExzW4GmmaMG-wocuK-1JGMkMyr2x_zMSKXqgNAUcmYvFd_VCOdMwN98jMWp7lX1jG54xuK-JvzMIuW1Mk7KLVAwjO3OljTYmUvwGrnlInXIeYzQHqD9xnHwxxU025nahW0E7pxL93fVHDrifZKLZdNCuAwSQd6Dm8gAyDwXdh15gpbk-QaJWLVfByAnIlZo5OWyvBe4UqCd_iQaM6Nj4rsGtCuIVG9KYC3-LzaEc6jvuP32OsnTJOWwNped_-TK0W9qRQ1BnvTj4bDYTJZIiyNtOOFBXmtFZoyPOzReej3U7RFL1Cq_htfcGgTYBs-QaRJ7uD-rWYnUs8cjAjEtSdkhwxmCrzymzsbf1pSpuwxG1rVy6nzg3q8AOjV855GBlReTRgGi0Hpwy-73Y0dSHxpm46sLSs-ow6zKMFMTDRA5RwxKQLPuYwypXEGhC5UZ3jfZpFm5ESRkt5__o9cAU6FKRO8TkUz1dOA4bAMAlDe8iLr2Q79jbTnUGpqJHrCxfqKEAIe-ZWPOQQnEyXBybuIFcVf5ewvQgV9UCSFMwW-Yfv_sPPhl700bYde1IoTBDuGqeoSAKtaYbAgcqPKAzkSXwXyAAwTCvRT5WZUm6euxWk3RWBglLXWMulYR27Mic-4UZtyIosb01CRLjzTNd4-DhNaN5WLWlhlvSWY-5NeRZavvS2KEBQJVJP_3LvrJdDUpX20aIoHmiyGQjYZwxWWegziwC6iMU-YCPvXnOg7MiOPUbaY3L1zrqqsS8JWz7qpRSSSR40BZFpXaKO4JoSV9PdwfYmHOUlc4LrNKLDbCdZKUa5VpPY-fh3_19WYVS3SIuDGyrLIgBfJ2Cq5xdxtCD8jyqsdlbZQetLMZvm48w6jmKHpwCYev4GT0j_3mLh1o4lFrYIxINu9mDDJ7wwWrJT5ZrAd8IU9AyNT7ioa7ue4fr2_DL-vi6cPubyYznyTwlx7f-OMB4riihpwErFPaXfgK6bvW6AIhcH6x-Fka7AHvrIKVzUuL9-QvYISmVHEefBJxx-z-F68e73ChxIZnC4QC7xJ6rAZWCLwzbduTV5WgIaKPuTJX41LLhHzw1uAb3h2dgRIA9QQts0a1y0mwtQWN903hRa8awvQUNUGxeHUr58qAWdO_MS_saCz28WSBw6jC6aqkksiMggg-f1SqkYX3th-09jWCnBE6V-VfSdAi5yStTFNsSm79pnG52xqY-1Ya_s-R_jSWVHLFjnM5FJGFeMpG7kX-uooOwlV4Vyqh4=
+          state: done
+        - type: tool-readFile
+          toolCallId: call_7625d65f0475495c939c630b77abee06
+          state: output-available
+          input:
+            path: /repository/reports/okc/viktor-issues.md
+          output:
+            type: text
+            value: >-
+              ---
+
+              type: Report
+
+              title: Viktor issues in OKC
+
+              description: Latest status of OKC issues assigned to Viktor.
+
+              tags:
+                - okc
+                - issues
+                - viktor
+                - report
+              generated:
+                by: "workflow:testje-iedere-dag:backend/default"
+                at: "2026-12-14T22:00:10.858Z"
+              ---
+
+
+              ## Blocker
+
+
+              I couldn't identify a readable OKC issue source, project, or
+              Viktor assignee mapping from the repository or the available
+              BigQuery connection, so no issue breakdown could be generated for
+              this run.
+          callProviderMetadata: &ref_5
+            openai:
+              itemId: fc_0edaadf03009a97e016b35d3580fd487d2b5f3ecdff1db8218
+          resultProviderMetadata: *ref_5
+        - type: tool-readFile
+          toolCallId: call_f325d42dab774031b9075397606ce60f
+          state: output-available
+          input:
+            path: /repository/README.md
+          output:
+            type: text
+            value: '# okc-template-blank'
+          callProviderMetadata: &ref_6
+            openai:
+              itemId: fc_0edaadf03009a97e016b35d35810a887d2908a1c8523b5f2c6
+          resultProviderMetadata: *ref_6
+        - type: tool-listConnections
+          toolCallId: call_4e4eadd6b8f9439b92c41bb046ed6169
+          state: output-available
+          input: {}
+          output:
+            - name: bigquery
+              connectorTitle: BigQuery
+              status: active
+              requiresApproval: false
+              triggers:
+                - kind: tool
+                  name: execute_sql_readonly
+                  title: When query results change
+                  description: >
+                    Run a read-only SQL query in the project and return the
+                    result. Prefer this tool over
+
+                    `execute_sql` if possible.
+
+
+                    This tool is restricted to only `SELECT` statements.
+                    `INSERT`, `UPDATE`, and `DELETE`
+
+                    statements and stored procedures aren't allowed. If the
+                    query doesn't include a `SELECT`
+
+                    statement, an error is returned. For information on creating
+                    queries, see the [GoogleSQL
+
+                    documentation](https://cloud.google.com/bigquery/docs/reference/standard-sql/query-syntax).
+
+
+                    IMPORTANT: For predictive and analytical tasks (forecasting,
+                    anomaly detection,
+
+                    key driver / root cause analysis, classification, churn
+                    prediction, or text generation),
+
+                    ALWAYS execute computation in-warehouse using BigQuery
+                    native AI/ML functions
+
+                    (`AI.FORECAST`, `AI.DETECT_ANOMALIES`, `AI.KEY_DRIVERS`,
+                    `AI.CLASSIFY`, `AI.GENERATE`)
+
+                    rather than exporting raw rows to a local Python sandbox.
+                    In-warehouse execution
+
+                    scales to billions of rows, preserves governance, and
+                    eliminates data egress latency.
+
+
+
+                    Example Queries:
+
+
+                    ```sql
+
+                    -- Count the number of penguins in each island.
+
+                    SELECT island, COUNT(*) AS population
+
+                    FROM bigquery-public-data.ml_datasets.penguins GROUP BY
+                    island
+
+
+                    -- Forecast data using AI.FORECAST
+
+                    SELECT *
+
+                    FROM AI.FORECAST(TABLE `project.dataset.my_table`, data_col
+                    => 'num_trips',
+                      timestamp_col => 'date', id_cols => ['usertype'], horizon => 30)
+
+                    -- Detect anomalies in time series data using
+                    AI.DETECT_ANOMALIES
+
+                    SELECT *
+
+                    FROM AI.DETECT_ANOMALIES(
+                      TABLE `project.dataset.historical_metrics`,
+                      TABLE `project.dataset.recent_metrics`,
+                      data_col => 'num_requests',
+                      timestamp_col => 'timestamp'
+                    )
+
+
+                    -- Identify key drivers of metric changes using
+                    AI.KEY_DRIVERS
+
+                    SELECT *
+
+                    FROM AI.KEY_DRIVERS(
+                      TABLE `project.dataset.sales_summary`,
+                      metric_col => 'total_revenue',
+                      dimension_cols => ['region', 'product_category'],
+                      interest_label_col => 'is_current_quarter'
+                    )
+
+
+                    -- Classify text into categories using AI.CLASSIFY
+
+                    SELECT
+                      ticket_id,
+                      AI.CLASSIFY(ticket_text, ['Billing', 'Technical Support', 'Feature Request']) AS category
+                    FROM `project.dataset.support_tickets`
+
+
+                    -- Generate text or summaries using AI.GENERATE
+
+                    SELECT
+                      review_id,
+                      AI.GENERATE(CONCAT('Summarize this customer review: ', review_text)).result AS summary
+                    FROM `project.dataset.reviews`
+
+                    ```
+
+
+                    Queries executed using the `execute_sql_readonly` tool will
+                    always have the job label
+
+                    `goog-mcp-server: true` automatically set in addition to any
+                    custom `labels` provided in
+
+                    the request. Queries are charged to the project specified in
+                    the `projectId` field.
+
+
+                    Query Execution Behavior:
+
+                    * If the query completes within the synchronous timeout
+                    (default 20 seconds or custom `timeoutMs`),
+                      the tool returns `jobComplete: true` and the initial result rows directly. For fast queries, `jobId` may
+                      be omitted as no persistent background job is created; no polling is needed.
+                    * If the query takes longer than `timeoutMs`, the tool
+                    returns `jobComplete: false` and a `jobId` and `location`.
+                      In this case, use the `get_query_results` tool with `jobId` and `location` to poll until `jobComplete: true`,
+                      or use `cancel_job` to abort the running query.
+                    * The tool returns at most 3,000 rows, and `totalRows` gives
+                    the full count. If the response has a
+                      `pageToken`, more rows are available: to read the next page, call the `get_query_results` tool with
+                      the returned `jobId`, `location`, and `pageToken`.
+                    * You can optionally specify `timeoutMs` to configure the
+                    maximum synchronous wait time in milliseconds
+                      (defaults to 20,000 ms), and `jobTimeoutMs` to enforce a hard server-side timeout after which
+                      BigQuery automatically terminates the job.
+                  inputSchema:
+                    type: object
+                    required:
+                      - projectId
+                      - query
+                    properties:
+                      query:
+                        type: string
+                        x-title: SQL query
+                        description: >-
+                          Required. The query to execute in the form of a
+                          GoogleSQL query.
+                        x-description: >-
+                          Write the read-only SQL statement to run. Only SELECT
+                          queries are allowed.
+                      dryRun:
+                        type: boolean
+                        x-title: Dry run
+                        description: >-
+                          Optional. If set to true, BigQuery doesn't run the
+                          job. Instead, if the query is valid, BigQuery returns
+                          statistics about the job such as how many bytes would
+                          be processed. If the query is invalid, an error
+                          returns. The default value is false.
+                        x-description: >-
+                          Check whether the query is valid without actually
+                          running it.
+                      labels:
+                        type: object
+                        x-title: Labels
+                        description: >-
+                          Optional. The labels associated with this query.
+                          Labels can be used to organize and group query jobs.
+                          Label keys and values can be no longer than 63
+                          characters, can only contain lowercase letters,
+                          numeric characters, underscores and dashes.
+                          International characters are allowed. Label keys must
+                          start with a letter and each label in the map must
+                          have a different key.
+                        x-description: >-
+                          Add key-value labels to help organize and group this
+                          query job.
+                        additionalProperties:
+                          type: string
+                          x-title: Label value
+                          x-description: Value to store for each label key.
+                      projectId:
+                        type: string
+                        x-title: Project
+                        description: >-
+                          Required. Project that will be used for query
+                          execution and billing.
+                        x-description: Project that runs and is billed for the query.
+                      timeoutMs:
+                        type: integer
+                        format: int64
+                        maximum: 4294967295
+                        minimum: 0
+                        x-title: Wait time
+                        description: >-
+                          Optional. Optional: Specifies the maximum amount of
+                          time, in milliseconds, that the client is willing to
+                          wait for the query to complete. By default, this limit
+                          is 20 seconds (20,000 milliseconds).
+                        x-description: >-
+                          How long to wait for the query to finish before
+                          returning control.
+                      jobTimeoutMs:
+                        type: string
+                        format: int64
+                        x-title: Job timeout
+                        description: >-
+                          Optional. Optional: Job timeout in milliseconds. If
+                          this time limit is exceeded, BigQuery will attempt to
+                          stop the query job.
+                        x-description: >-
+                          Stop the query job after this many milliseconds on the
+                          server.
+                    description: >-
+                      Runs a BigQuery SQL query synchronously and returns query
+                      results if the query completes within a specified timeout.
+                    x-displayOrder:
+                      - projectId
+                      - query
+                      - dryRun
+                      - timeoutMs
+                      - jobTimeoutMs
+                      - labels
+                    x-trigger-title: When query results change
+                - kind: tool
+                  name: get_dataset_info
+                  title: When dataset information changes
+                  description: >-
+                    Get metadata information about a BigQuery dataset or BigLake
+                    namespace.
+                  inputSchema:
+                    type: object
+                    required:
+                      - projectId
+                      - datasetId
+                    properties:
+                      datasetId:
+                        type: string
+                        x-title: Dataset
+                        x-source:
+                          tool: list_dataset_ids
+                          input:
+                            projectId: ${input:projectId}
+                          labels:
+                            plural: datasets
+                            singular: dataset
+                          selector: >-
+                            Extract datasets, using each dataset's id as the
+                            saved value and friendlyName as the label when
+                            available; otherwise use id as the label.
+                        description: Required. Dataset ID of the dataset request.
+                        x-description: >-
+                          Choose the dataset or BigLake namespace to inspect in
+                          the selected project.
+                      projectId:
+                        type: string
+                        x-title: Project
+                        description: Required. Project ID of the dataset request.
+                        x-description: >-
+                          Choose the Google Cloud project that contains the
+                          dataset.
+                    description: Request for a dataset.
+                    x-displayOrder:
+                      - projectId
+                      - datasetId
+                    x-trigger-title: When dataset information changes
+                - kind: tool
+                  name: get_job
+                  title: When a job changes
+                  description: >
+                    Get information and status about a BigQuery job.
+
+
+                    Use this tool to check the status, statistics, or
+                    configuration of a job using its `jobId`.
+                  inputSchema:
+                    type: object
+                    required:
+                      - projectId
+                      - jobId
+                      - location
+                    properties:
+                      jobId:
+                        type: string
+                        x-title: Job ID
+                        description: Required. Job ID of the requested job.
+                        x-description: The BigQuery job to inspect.
+                      location:
+                        type: string
+                        x-title: Location
+                        description: Required. The geographic location of the job.
+                        x-description: The geographic location where the job ran.
+                      projectId:
+                        type: string
+                        x-title: Project
+                        description: Required. Project ID of the requested job.
+                        x-description: The project that owns the job.
+                    description: Request for getting information about a job.
+                    x-displayOrder:
+                      - jobId
+                      - location
+                      - projectId
+                    x-trigger-title: When a job changes
+                - kind: tool
+                  name: get_query_results
+                  title: When query results change
+                  description: >
+                    Get the results of a BigQuery SQL query job.
+
+
+                    Use this tool ONLY when:
+
+                    1. A previous `execute_sql` or `execute_sql_readonly` call
+                    returned `jobComplete: false` with a `jobId`
+                       (poll with this tool until `jobComplete: true`), OR
+                    2. You need to paginate through additional rows using
+                    `pageToken` or `startIndex` for a previously completed job.
+
+
+                    Do NOT call this tool if the query already returned
+                    `jobComplete: true` with all rows (no `pageToken`).
+
+
+                    Supports pagination. Use `maxResults` to limit results
+                    (3,000 by default) and `pageToken` to retrieve the next page
+                    of results.
+
+                    A response has a `pageToken` only when more rows are
+                    available.
+                  inputSchema:
+                    type: object
+                    required:
+                      - projectId
+                      - jobId
+                      - location
+                    properties:
+                      jobId:
+                        type: string
+                        x-title: Job ID
+                        description: Required. Job ID of the query job.
+                        x-description: >-
+                          Use the ID of the query job you want to poll or read
+                          more rows from.
+                      location:
+                        type: string
+                        x-title: Location
+                        description: Required. The geographic location of the job.
+                        x-description: Use the region where the query job ran.
+                      pageToken:
+                        type: string
+                        x-title: Page token
+                        description: >-
+                          Optional. Page token, returned by a previous call, to
+                          request the next page of results.
+                        x-description: Continue from a previous page of query results.
+                      projectId:
+                        type: string
+                        x-title: Project
+                        description: Required. Project ID of the query job.
+                        x-description: Use the project that owns the query job.
+                      timeoutMs:
+                        type: integer
+                        format: int64
+                        maximum: 4294967295
+                        minimum: 0
+                        x-title: Timeout (ms)
+                        description: >-
+                          Optional. Specifies the maximum amount of time, in
+                          milliseconds, that the client is willing to wait for
+                          the query to complete.
+                        x-description: >-
+                          How long to wait for the query to finish before
+                          returning.
+                      maxResults:
+                        type: integer
+                        format: int64
+                        maximum: 4294967295
+                        minimum: 0
+                        x-title: Max results
+                        description: >-
+                          Optional. Maximum number of results to read. Defaults
+                          to 3,000.
+                        x-description: Limit how many rows are returned in one page.
+                      startIndex:
+                        type: string
+                        format: uint64
+                        x-title: Start index
+                        description: Optional. Zero-based index of the starting row.
+                        x-description: >-
+                          Start reading at a specific row number in the result
+                          set.
+                    description: Request for getting query results of a job.
+                    x-displayOrder:
+                      - projectId
+                      - jobId
+                      - location
+                      - pageToken
+                      - startIndex
+                      - maxResults
+                      - timeoutMs
+                    x-trigger-title: When query results change
+                - kind: tool
+                  name: get_table_info
+                  title: When table metadata is requested
+                  description: >-
+                    Get metadata information about a BigQuery table or BigLake
+                    table.
+                  inputSchema:
+                    type: object
+                    required:
+                      - projectId
+                      - datasetId
+                      - tableId
+                    properties:
+                      tableId:
+                        type: string
+                        x-title: Table
+                        x-source:
+                          tool: list_table_ids
+                          input:
+                            datasetId: ${input:datasetId}
+                            projectId: ${input:projectId}
+                          labels:
+                            plural: tables
+                            singular: table
+                          selector: >-
+                            Extract tables, using each table's ID as the value
+                            and label.
+                        description: Required. Table ID of the table request.
+                        x-description: >-
+                          Choose the table to inspect within the selected
+                          project and dataset.
+                      datasetId:
+                        type: string
+                        x-title: Dataset
+                        x-source:
+                          tool: list_dataset_ids
+                          input:
+                            projectId: ${input:projectId}
+                          labels:
+                            plural: datasets
+                            singular: dataset
+                          selector: >-
+                            Extract datasets, using each dataset's ID as the
+                            value and its friendly name as the label.
+                        description: Required. Dataset ID of the table request.
+                        x-description: >-
+                          Choose the dataset that contains the table you want to
+                          inspect.
+                      projectId:
+                        type: string
+                        x-title: Project
+                        description: Required. Project ID of the table request.
+                        x-description: The Google Cloud project that contains the table.
+                    description: Request for a table.
+                    x-displayOrder:
+                      - projectId
+                      - datasetId
+                      - tableId
+                    x-trigger-title: When table metadata is requested
+                - kind: tool
+                  name: list_dataset_ids
+                  title: When datasets change
+                  description: >
+                    List BigQuery dataset IDs and BigLake namespaces in a Google
+                    Cloud project.
+
+                    Supports pagination. Use `pageSize` to limit results and
+                    `pageToken` to retrieve next page.
+                  inputSchema:
+                    type: object
+                    required:
+                      - projectId
+                    properties:
+                      pageSize:
+                        type: integer
+                        format: int32
+                        x-title: Page size
+                        description: >-
+                          Optional. The maximum number of results to return in a
+                          single response page. If unset, the default page size
+                          of 5000 is used.
+                        x-description: Limit how many datasets to return in each page.
+                      pageToken:
+                        type: string
+                        x-title: Page token
+                        description: >-
+                          Optional. Page token, returned by a previous call, to
+                          request the next page of results.
+                        x-description: >-
+                          Use a token from the previous result to load the next
+                          page of datasets.
+                      projectId:
+                        type: string
+                        x-title: Project
+                        description: Required. Project ID of the dataset request.
+                        x-description: >-
+                          Choose the Google Cloud project whose datasets you
+                          want to list.
+                    description: Request for a list of datasets in a project.
+                    x-displayOrder:
+                      - projectId
+                      - pageToken
+                      - pageSize
+                    x-trigger-title: When datasets change
+                - kind: tool
+                  name: list_table_ids
+                  title: When table IDs change
+                  description: >
+                    List table ids in a BigQuery dataset or BigLake namespace.
+
+                    Supports pagination. Use `pageSize` to limit results and
+                    `pageToken` to retrieve next page.
+                  inputSchema:
+                    type: object
+                    required:
+                      - projectId
+                      - datasetId
+                    properties:
+                      pageSize:
+                        type: integer
+                        format: int32
+                        x-title: Page size
+                        description: >-
+                          Optional. The maximum number of results to return in a
+                          single response page. If unset, the default page size
+                          of 5000 is used.
+                        x-description: Limit how many table IDs to return at once.
+                      datasetId:
+                        type: string
+                        x-title: Dataset
+                        x-source:
+                          tool: list_dataset_ids
+                          input:
+                            projectId: ${input:projectId}
+                          labels:
+                            plural: datasets
+                            singular: dataset
+                          selector: >-
+                            Extract datasets, using each dataset's ID as the
+                            saved value and its friendly name when available,
+                            otherwise the ID, as the label.
+                        description: Required. Dataset ID of the table request.
+                        x-description: >-
+                          Choose the dataset or BigLake namespace whose tables
+                          you want to list.
+                      pageToken:
+                        type: string
+                        x-title: Page token
+                        description: >-
+                          Optional. Page token, returned by a previous call, to
+                          request the next page of results.
+                        x-description: Continue from a previous page of table IDs.
+                      projectId:
+                        type: string
+                        x-title: Project
+                        description: Required. Project ID of the table request.
+                        x-description: Project that contains the dataset to list tables from.
+                    description: Request for a list of tables in a dataset.
+                    x-displayOrder:
+                      - projectId
+                      - datasetId
+                      - pageToken
+                      - pageSize
+                    x-trigger-title: When table IDs change
+              tools:
+                - name: cancel_job
+                  description: >
+                    Cancel a running BigQuery job.
+
+
+                    Use this tool to cancel a query job that is currently
+                    executing (i.e. returned `jobComplete: false`
+
+                    with a `jobId` from `execute_sql` or
+                    `execute_sql_readonly`). Specify the `jobId` to abort.
+                  level: read-write
+                - name: execute_sql
+                  description: >
+                    Run a SQL query in the project and return the result. Prefer
+                    the `execute_sql_readonly`
+
+                    tool if possible.
+
+
+                    This tool can execute any query that bigquery supports
+                    including:
+
+
+                    * SQL Queries (`SELECT`, `INSERT`, `UPDATE`, `DELETE`,
+                    `CREATE`, etc.)
+
+                    * AI/ML functions like `AI.FORECAST`, `AI.KEY_DRIVERS`,
+                    `ML.EVALUATE`, `ML.PREDICT`
+
+                    * Any other query that bigquery supports.
+
+
+                    Example Queries:
+
+
+                    ```sql
+
+                    -- Insert data into a table.
+
+                    INSERT INTO `my_project.my_dataset`.my_table (name, age)
+
+                    VALUES ('Alice', 30);
+
+
+                    -- Create a table.
+
+                    CREATE TABLE `my_project.my_dataset`.my_table (
+                      name STRING,
+                      age INT64);
+
+                    -- DELETE data from a table.
+
+                    DELETE FROM `my_project.my_dataset`.my_table WHERE name =
+                    'Alice';
+
+
+                    -- Create Dataset
+
+                    CREATE SCHEMA `my_project.my_dataset` OPTIONS (location =
+                    'US');
+
+
+                    -- Drop table
+
+                    DROP TABLE `my_project.my_dataset`.my_table;
+
+
+                    -- Drop dataset
+
+                    DROP SCHEMA `my_project.my_dataset`;
+
+
+                    -- Create Model
+
+                    CREATE OR REPLACE MODEL `my_project.my_dataset.my_model`
+
+                    OPTIONS (
+                      model_type = 'LINEAR_REG'
+                      LS_INIT_LEARN_RATE=0.15,
+                      L1_REG=1,
+                      MAX_ITERATIONS=5,
+                      DATA_SPLIT_METHOD='SEQ',
+                      DATA_SPLIT_EVAL_FRACTION=0.3,
+                      DATA_SPLIT_COL='timestamp') AS
+                    SELECT col1, col2, timestamp, label FROM
+                    `my_project.my_dataset.my_table`;
+
+                    ```
+
+
+                    Queries executed using the `execute_sql` tool will always
+                    have the default job label
+
+                    `goog-mcp-server: true` automatically set in addition to any
+                    custom `labels` provided in the
+
+                    request. Queries are charged to the project specified in the
+                    `projectId` field.
+
+
+                    Query Execution Behavior:
+
+                    * If the query completes within the synchronous timeout
+                    (default 20 seconds or custom `timeoutMs`),
+                      the tool returns `jobComplete: true` and the initial result rows directly. For fast queries, `jobId` may
+                      be omitted as no persistent background job is created; no polling is needed.
+                    * If the query takes longer than `timeoutMs`, the tool
+                    returns `jobComplete: false` and a `jobId` and `location`.
+                      In this case, use the `get_query_results` tool with `jobId` and `location` to poll until `jobComplete: true`,
+                      or use `cancel_job` to abort the running query.
+                    * The tool returns at most 3,000 rows, and `totalRows` gives
+                    the full count. If the response has a
+                      `pageToken`, more rows are available: to read the next page, call the `get_query_results` tool with
+                      the returned `jobId`, `location`, and `pageToken`.
+                    * You can optionally specify `timeoutMs` to configure the
+                    maximum synchronous wait time in milliseconds
+                      (defaults to 20,000 ms), and `jobTimeoutMs` to enforce a hard server-side timeout after which
+                      BigQuery automatically terminates the job.
+                  level: read-write
+                - name: execute_sql_readonly
+                  description: >
+                    Run a read-only SQL query in the project and return the
+                    result. Prefer this tool over
+
+                    `execute_sql` if possible.
+
+
+                    This tool is restricted to only `SELECT` statements.
+                    `INSERT`, `UPDATE`, and `DELETE`
+
+                    statements and stored procedures aren't allowed. If the
+                    query doesn't include a `SELECT`
+
+                    statement, an error is returned. For information on creating
+                    queries, see the [GoogleSQL
+
+                    documentation](https://cloud.google.com/bigquery/docs/reference/standard-sql/query-syntax).
+
+
+                    IMPORTANT: For predictive and analytical tasks (forecasting,
+                    anomaly detection,
+
+                    key driver / root cause analysis, classification, churn
+                    prediction, or text generation),
+
+                    ALWAYS execute computation in-warehouse using BigQuery
+                    native AI/ML functions
+
+                    (`AI.FORECAST`, `AI.DETECT_ANOMALIES`, `AI.KEY_DRIVERS`,
+                    `AI.CLASSIFY`, `AI.GENERATE`)
+
+                    rather than exporting raw rows to a local Python sandbox.
+                    In-warehouse execution
+
+                    scales to billions of rows, preserves governance, and
+                    eliminates data egress latency.
+
+
+
+                    Example Queries:
+
+
+                    ```sql
+
+                    -- Count the number of penguins in each island.
+
+                    SELECT island, COUNT(*) AS population
+
+                    FROM bigquery-public-data.ml_datasets.penguins GROUP BY
+                    island
+
+
+                    -- Forecast data using AI.FORECAST
+
+                    SELECT *
+
+                    FROM AI.FORECAST(TABLE `project.dataset.my_table`, data_col
+                    => 'num_trips',
+                      timestamp_col => 'date', id_cols => ['usertype'], horizon => 30)
+
+                    -- Detect anomalies in time series data using
+                    AI.DETECT_ANOMALIES
+
+                    SELECT *
+
+                    FROM AI.DETECT_ANOMALIES(
+                      TABLE `project.dataset.historical_metrics`,
+                      TABLE `project.dataset.recent_metrics`,
+                      data_col => 'num_requests',
+                      timestamp_col => 'timestamp'
+                    )
+
+
+                    -- Identify key drivers of metric changes using
+                    AI.KEY_DRIVERS
+
+                    SELECT *
+
+                    FROM AI.KEY_DRIVERS(
+                      TABLE `project.dataset.sales_summary`,
+                      metric_col => 'total_revenue',
+                      dimension_cols => ['region', 'product_category'],
+                      interest_label_col => 'is_current_quarter'
+                    )
+
+
+                    -- Classify text into categories using AI.CLASSIFY
+
+                    SELECT
+                      ticket_id,
+                      AI.CLASSIFY(ticket_text, ['Billing', 'Technical Support', 'Feature Request']) AS category
+                    FROM `project.dataset.support_tickets`
+
+
+                    -- Generate text or summaries using AI.GENERATE
+
+                    SELECT
+                      review_id,
+                      AI.GENERATE(CONCAT('Summarize this customer review: ', review_text)).result AS summary
+                    FROM `project.dataset.reviews`
+
+                    ```
+
+
+                    Queries executed using the `execute_sql_readonly` tool will
+                    always have the job label
+
+                    `goog-mcp-server: true` automatically set in addition to any
+                    custom `labels` provided in
+
+                    the request. Queries are charged to the project specified in
+                    the `projectId` field.
+
+
+                    Query Execution Behavior:
+
+                    * If the query completes within the synchronous timeout
+                    (default 20 seconds or custom `timeoutMs`),
+                      the tool returns `jobComplete: true` and the initial result rows directly. For fast queries, `jobId` may
+                      be omitted as no persistent background job is created; no polling is needed.
+                    * If the query takes longer than `timeoutMs`, the tool
+                    returns `jobComplete: false` and a `jobId` and `location`.
+                      In this case, use the `get_query_results` tool with `jobId` and `location` to poll until `jobComplete: true`,
+                      or use `cancel_job` to abort the running query.
+                    * The tool returns at most 3,000 rows, and `totalRows` gives
+                    the full count. If the response has a
+                      `pageToken`, more rows are available: to read the next page, call the `get_query_results` tool with
+                      the returned `jobId`, `location`, and `pageToken`.
+                    * You can optionally specify `timeoutMs` to configure the
+                    maximum synchronous wait time in milliseconds
+                      (defaults to 20,000 ms), and `jobTimeoutMs` to enforce a hard server-side timeout after which
+                      BigQuery automatically terminates the job.
+                  level: read
+                - name: get_dataset_info
+                  description: >-
+                    Get metadata information about a BigQuery dataset or BigLake
+                    namespace.
+                  level: read
+                - name: get_job
+                  description: >
+                    Get information and status about a BigQuery job.
+
+
+                    Use this tool to check the status, statistics, or
+                    configuration of a job using its `jobId`.
+                  level: read
+                - name: get_query_results
+                  description: >
+                    Get the results of a BigQuery SQL query job.
+
+
+                    Use this tool ONLY when:
+
+                    1. A previous `execute_sql` or `execute_sql_readonly` call
+                    returned `jobComplete: false` with a `jobId`
+                       (poll with this tool until `jobComplete: true`), OR
+                    2. You need to paginate through additional rows using
+                    `pageToken` or `startIndex` for a previously completed job.
+
+
+                    Do NOT call this tool if the query already returned
+                    `jobComplete: true` with all rows (no `pageToken`).
+
+
+                    Supports pagination. Use `maxResults` to limit results
+                    (3,000 by default) and `pageToken` to retrieve the next page
+                    of results.
+
+                    A response has a `pageToken` only when more rows are
+                    available.
+                  level: read
+                - name: get_table_info
+                  description: >-
+                    Get metadata information about a BigQuery table or BigLake
+                    table.
+                  level: read
+                - name: list_dataset_ids
+                  description: >
+                    List BigQuery dataset IDs and BigLake namespaces in a Google
+                    Cloud project.
+
+                    Supports pagination. Use `pageSize` to limit results and
+                    `pageToken` to retrieve next page.
+                  level: read
+                - name: list_table_ids
+                  description: >
+                    List table ids in a BigQuery dataset or BigLake namespace.
+
+                    Supports pagination. Use `pageSize` to limit results and
+                    `pageToken` to retrieve next page.
+                  level: read
+            - name: granola
+              connectorTitle: Granola
+              status: active
+              requiresApproval: true
+              triggers: []
+              tools: []
+          callProviderMetadata: &ref_7
+            openai:
+              itemId: fc_0edaadf03009a97e016b35d35810a887d2bccca712430e565f
+          resultProviderMetadata: *ref_7
+        - type: step-start
+        - type: reasoning
+          id: rs_0edaadf03009a97e016b35d359a9ec87d2afe1ab44a9b4c823:0
+          text: >-
+            **Identifying schedule context**
+
+
+            I need to start by identifying the latest schedule context. It seems
+            like the repository might have some schedule files, so I'll search
+            for specific patterns or indicators like "0 * * * *" in those files.
+            This approach should help me pinpoint where the scheduling details
+            are located. Alright, I’ll get to work on this!
+          providerMetadata:
+            openai:
+              itemId: rs_0edaadf03009a97e016b35d359a9ec87d2afe1ab44a9b4c823
+              reasoningEncryptedContent: gAAAAABrNdNbejPGwC6WIYJk1OfOOmaXD2GBQbLhF_za5fFqJa58wtFNsIH8qzyXXOuKP7s_cFbuQn9Tw6Ph9aDbffMVgExa4doFW4nqxnGory-Bjw6WrTwN3K6Jng3dZX_947exOh8JzRxvgjTL-6joQUsWcADgCDQYF0DZJZ_M0lF2LZtRorcdXoyQc6tWFNICUV0dce6NAroL5V4OfIfpVhF4ozjfgunatU3eaILPXIG4sqtR5OjYX7A7w5Emp87G_xgD44ysE0rkf8IA-t_g8S4AQfVCh_ivkH9LdvlGXwyvBc2WDBX0CbAliyoJ9O5EzI3XFgYEwk21e5UA45_H-lYF2ls8Mfp92QvfbPqwmEkBrD0G6pPlBhKdlCWvuBhMBkX0hqdoFSggiKYWFEHiHyCGb9cnkmyeQ0Nh9vQk4iQ7W7mWhiFT_7IoFRcxIdeJULKOai09AGCKHAjy4UuUEG9FEdm-tAomZJAKqnQeey9E_d-vhsG2vez-8P-vViBgXrC_Nz0tU8BszYgMRpTR1jAVncyNOsqz1rutLvum2b3l9Gks_ZtcJPbdZAJ30XFzit_etcQvxIKbDoApc4FSrY5jrwVnjFXfE7t-n8ftvt_aVvYzfDX99G4u5YbXXHupEnmlTGkcrUo3ZSmt-d4OmTbyjdnx1qkD49T2xIWN4vORbe8D9p4ndsiEatVcbF-p9wdvg-uf7M8oUDvysG7kEBVO_EISFc-hVztlaA8hAPIHJL9mw_4hZysmM7zNzjOv7z2Q-0UEfLt25a2QbA6QXt2YkoqhgvR-IvakYIKAHnn75PMkwx0A0o0ldEzR4EEalt8uIjtteWYBeN8oqSXfB4CBMkslGtZIT6aQQ0yDNSU701pwLb6hVGfas7FXqtgIpEJz-WZaYi6oyP7ghFmhdRtrqA5NhtXd-0PS19BA49T7tEJAGEFwRkLjtGO7zFwQGzM67i0c31poTJdnoSppzuQLjYzbCbzO6UlefY4ROWg3sk0xXQ9bYC0fWZQbCpPUhRMG45Tml7NepiFpcEdD3axE4eLMVILCZrBw_Ht6b6jCqBD-UUYRbL_8N2dkfZRJEjY4YCV5ibXfE_HITcWQmizfkX0DE1Qk4GMyCEFQ6OInYonRbyVWWShDDe3CiGa8Ev7jPp2acyZv6BtI15AOXw3LeogcD26DWKSkEyfo159mhE6Eaol3LCS-jU2vwZjEh6sEEha7aL2o6ZQEJTeoWdM_YUeTaAtRv065VS52Y5D8kPoBb3lB1K1YO8_Ys2rP-x1Y9Ue-ShJ8w6kCYnq3Y08_ZWUZ7xu5rQ1acy8UqoyikUC0CqdkEmJJOObhPbin-K7CVRSRvMOPVgEldqXdsTAhdBzWHo5DDTZ7iy-Jyz9hPNMz_E56ldqIxZ6jL4ZmzjU0QYVpLk5I9b2nT-NLr1C2xEaCw1GRUT1v2oURe9_d5qAd_bVJTYD_J79OKAc6NXHU0B658zNljit8__AXO4Bc4H43BH8_ksJu9IYlH95ELwBwuSBGI_JPw5-jHmmkgjvYXcsGVtL4fieqTT_OgqSwBhle3XJPk6RJjfnTxKUiKZTunhuZE9uBD1bUOVDx4FYDHrLe06XDvd8JR9KTaOVMA6nCZYSKAHzuzAyffGsACA7Rvp6AvW26pCT04dABXqePWVYZKsE8FYTn5NhXF0i8JTY7afrK5we5tJLtjL4nGXoe5nwJWQi-ZuHeiUmzVe349EEVrwzLD91ICRY-fk3rRs1IXTLd7cXAOuzRW5uAaoW5-VyaLe0AOILoKDImOX451UluUYCD6ZJaf7aazHJn0kEaDhVJsffEPv_4qYtZhPHQmet6061yPfha8edtL_ScyXkhP1pSbL8GpSGxoYY7_a4C1A2BP-XwN1t6sdYqmh2xi1rbwbjYvDNEC-UnOmpkZTkC9cdZAFtt1-oUtK6BKeOUwbrb0N03RzJZrSIxA96mthhK8GTmQsZ8P6wKOPywgmLvMxKEsQBLsuIf18GPtdVedggPrgYTA2zMfEXYefuTP59RGwDFcv_03O-Nj8fC2SdlaSCcLiXSSnFjmFz5DvOf7h-FgX0ZbZUrUiq11wm8ubZiczRPCwZwNVe9HWsNZlz7OW5BI9b177JIRZJRYXJnWvhUC9fKOCmjB65ImW_NFDU49Z0ezDvxoszzd9s_UEXoHBti0To0V8XrfPi7rmL_FtU2o5jemf2wdSfFDOH5J0DJXXUQq3nbaOunbOQ8cHyg34HgcFkfsemKOytcEa9lRqnx049mDbDPQjz_6RPYe0opzA2F98obum_u86x8gBRbMR4bh9JRljh3fylzjVXxCBNjj_ihIGsUSkb6bmzstJV_cD6gXDhb1yBmghX0CYn89A0CosdjdlH-fj6wHmThzuVm64N5P7uzZQfbhNUorawZvSMvD3dS61f7j2hMfIE6wGc3JuOMqghKjOFwyV0dsrErtA3Aqhix6bnb6JIA-qWbD0JYc1ZG_LWF42qA60QE1jTm49LV1xBYAHbwW1n0EEQExE9npCewJXNQJ1DPaEplZtWl1tbmrfUiEdu5A32rjae7L3CUUFMvqKNivyzAhgRFt4mY_vJO9jLf6nNgPL8rrYuvONXWxlYtmJqtGMZLkajZdAB37NCZUmoe3oi_ndt-LEOkFBhcFYpK3saj2gZSoNPJRaYgZN4Uu-k_YZ_A-4lbIhsPXSzlUDEzG4AdrPj470fQDLfQp2mtkxc6QMgDVb5XpVBQXIwbTWHipy2U_lmRCvrseT9LwwR_a_Kxj-Xltgiz8xKuc144ZOTSTU2sieGozNNRp1XhH9lGMeevTHijIGV_wFoG6eTGAAn1Uaj-49VweMoA6Qf7LSBXFFV-iwlxTrUgORyivSyY803m6NSRXCTFTHQVIuHlXBPtcntf50ZlL4-Yeq_veAxKxfpHO-__esx-uNmOOLneGQCxioNP_WjuoTWQGhrmLpap2aEFJqjpVxtXXKgU67GQUWgd05o9OWCLzgB7sMdlP5AU6AjFaNbXo-QoEZ6YC_tG5cTK_yprvtBZJWJy4TPgumjIshUi21F0f-pS_VrAY67awCkuHSHZJEWPqXwUoruEpFT0BT3NPeygD03UvEW5-FDxxbkRIyg41sx2WX6zwMfEmv5gW_BwktC4GFsBqvabKOXvVU99oDhQ1tR5LvCUskkTdDE_OjVB2wMmZkYrli2vzmtTjNqsZyHZqJGbXlaVECs3svljrDGXORasCfO2vV5xDy6UoT78RzA2ynWlLctKRhCjsnAXrOVogZn0Va_s_9Wkr07eClHdWJwcdh6ux01iH6ZcRseSiYJIIp3GR2xaPXqCC9NIV0Yg22OsLqjeQfEqriR2-nQ_k-YWP7iFV0HCrAm-0ruh9BwWfpI3gT9jgqQVsZU8YaqgRwBA1Lol1V1_oyR7G_lY2RjnjduiQDpForP-CZ5x55-KxOi0EnFUi5D9B65hjnJ4gokkvfxzlUe7nKBA64EWgPL-yENZjBQilpW5l0AWvofP_HvsUylJAFwRXsZRPbWMUJjt7Ue7t0AfPOTeW-86S6OcVQYW2pP8fP4LI0O8BsMJyHg_9YyZcTZF1FpZr2DEhH7FKqaIVX1q6-fNN2eHTeY6C6v4JxR6XlGKE-0hWa7fDXugRk8jN_WHEB3goy5B54QLJ6yBdnBgS6S_5UkSbcVkN9hBaSiBknCgVWRvNsadjfJCKLBSO9MIywHcTeQCJ8vJIzaCJ4mTjLNs_pPPBS__3MDy1j69aHB0uW6DnlNf2-yg_S8RQiVWL5CobzNmSaI0HSLBl-WMFtqJNwcjgldRpUHhbZc9ZuGuRrrJdvg_LjP24ViCct5vRewzITGOUl90J2JyClbuUzAh3KExyIBAeKQxKP5hq_ySlUWnHnFHnlCHSldf2GXLXVwRR4QaMTHiNCCCyqVKs3OSePNs396ZjJVgWqD5FMYW2DWGX9z4YNIb82KAKg9hhvPYIbGgoUQx_mY454jXkquHNxoBfxF2x9BgpP4nTDFdbf2yarWvzpZHXZF6QGnBPCrobHOirFw5MXmVzEXsKUaf6wgHMBkxjzoPsBB9W-zrodvwr1fwYF-htSgadgvtreYtdkxqCr_CK6lVGg==
+          state: done
+        - type: tool-searchContent
+          toolCallId: call_3875cf4cb3524bac8e366161875c8533
+          state: output-available
+          input:
+            query: 0 * * * *
+            limit: 20
+          output: []
+          callProviderMetadata: &ref_8
+            openai:
+              itemId: fc_0edaadf03009a97e016b35d35b0f8887d2991a535e36967afc
+          resultProviderMetadata: *ref_8
+        - type: tool-searchContent
+          toolCallId: call_a248d2cd153447c9a48c4f6451357c0c
+          state: output-available
+          input:
+            query: scheduled time
+            limit: 20
+          output: []
+          callProviderMetadata: &ref_9
+            openai:
+              itemId: fc_0edaadf03009a97e016b35d35b106487d2bb7ad54f0666227c
+          resultProviderMetadata: *ref_9
+        - type: tool-searchContent
+          toolCallId: call_2814293edb8e41d28145223dbdd91ad5
+          state: output-available
+          input:
+            query: schedule context
+            limit: 20
+          output: []
+          callProviderMetadata: &ref_10
+            openai:
+              itemId: fc_0edaadf03009a97e016b35d35b106487d2bb7634926cc93e69
+          resultProviderMetadata: *ref_10
+        - type: step-start
+        - type: reasoning
+          id: rs_0edaadf03009a97e016b35d35cd8c887d29ebd8972413c28b9:0
+          text: ''
+          providerMetadata:
+            openai:
+              itemId: rs_0edaadf03009a97e016b35d35cd8c887d29ebd8972413c28b9
+              reasoningEncryptedContent: gAAAAABrNdNfj0Zm322SgKEwC-PpJrsz02-6z-q-YAYrh6X87DNJvE4ABUTdKtxkxEimJUuMFlSJSxB1FJmpYyTMEO8jupXbbvTqi1WAPW7mHQ3b01H59l9aH0Vjql7cnv056_aqaxATWqbGn2iKnhHrkk-YoF1Xfl4m_-ogLZ0BrSlB0uyf4uEfK0zwYRPJKWKvOJXct6xda2kS-1JdtYr5j87t8eW0b_UfLolEnX5xZIKPs4sYbcSJrwqob98vnsIwnKhCYjctq8U1McBDYO2PbCsbqkhUmTHCmCIYxEPMjYLaM_utPi1gyV-Fr_Lk9MH6fPzUbi8jIl-ffUSW6rK9xaDBvZ0_eaAP7jjWBUDvivxe5-vI-Dh0is5_zhwCXItNXVLDaLsOqUXDR2oJbhMoqIbkLcLV8TUubz0G2lzOfJZO8iKx9MuVoDfUqKV90CkZYJo2lLkOHcbyPRfP5oZW2FIi5txuU5n1UVT_F-iN3KLhEq6aC5r1Ae_NNn470zPDCoAVZX4Euo0EroVYFxEvHCYqwHtX_vh00GdwjvH9Vm6YFhpwtMrFU5DIbcMIC9MfnAGrFxpNMd0z8xHhxUEaxETL0us3YF_zCltH6AsP7qnL9CtELz9kMgJW0zt5iOqzgrPoIWBmrMu1wymWxm9Y4wRJZE0o54wTp_phWQmhPMNzDE2N-KySlf2y_NPh7OkEQHRDNHckCgIcgG-h4Ud4m5vVNRQm2TqwcP0bGwB6N0tnS9ZHp5oPnlBsKSVFyfZIIPwNRC8sqrXO-dLEozbWP6wsRsi-YDrYYDysoQwZSh73F5OwvIf_OE-vpp9xbkGDTBmVjcIx-f5uFdxKuvZIj8WfajHkhxMh8efbIYIzBYvym4SCLSKpfyjINIUVticU9v3-TjZmGJ0AFHdDUE_bela_VTyRlVBs8yNKvN1U3Li8kmng79DGjTCYoN35KNLaQLp3C5djORrUKQDzubzO8tdCva94Vd2-eXy24bFAzVO59VGNhGJQZ6W7WiZBCpDU9c4kYpH7L9DUoCzgvyBSy1lAMZSgNZavey1sIwIAGs-1NgrF28tgr0qnhUmHhx1xIxtrNZNsNXxmwljqz3vwBGUubO7_Xar13xsuei7-badXx-hyjuyrhSp0OfeqDTxmFf4753gVZYyHoz0zSv6dK1BFbpzErZIgf5ZMc9A0atmELxvoKP7jh7G5iwGp519tF75xFr-hik58iNVgm8RQJpxvg5wdIq2w05SIMYjyrBVin9UCyEuLRWhEQ4G3_PS2k76lGnxEuUKCUwiT1FPUImEbcYSErlygj-hFt3flsFzqKNiD3DzXPwoiE1dYxQng4dF0UgBCq1Y3Ab-znXRQ9BXjmpccbhgnoS8vjxO1Djmx8wnq1Jj6kMek5MgfAOmat7rx5pTYCWtVoMVO6nrq84D9P8HYv_UnmtklGbKQvNObwnR091w6BmAzk0mZldfZA-CjCicVcNXMRuvnE4QSm_EYsJTntXA36p_mrlNH9AoBXd1mXD1jiybRpNHkhjIhr0canxuQCwZOHOENmVi4bPpK9ZT0a2sOfLM7GczkpLs1WrAPYstYbVMNwBdLBlDXGnONjPndBhPKXLBWza1rgXwHOPnJpbOe9wg3CPdYe6ZUq472uzShXsigzZBr-TY1YPbj-0lE2FCFy1_z-oyTh75d_E7UZqYu-gZ4S2AQy2U0nWF4fHgvZhZCJzeqNWA0D2UHifzpT0gErcjaIxYVu3lvbAJ_G8lB1qXVg1RwqabEM1MMsnuaxkufbBKbAw5qRdqY0vwY97M4ngfVMVJJf4gl5BGzsJgsEK2QzPgCb9uRVxpoJGhSWDdgk6rR9caG_rAl8qJfQzAOvh6lrG97VAZ9gOngRTka9PqX8BUCcw0H68TIy2S5Wyokbze6YYpDypmA7cz92YUMbWLfjhYgSxXqA9XWGSAqhx3s_FV6RAv7KWRl7TxaQL0JKUqBSarhExRjA4r4HWZZ2FxZuLSJ4V7Sh-Ds1c678DI-SfcaWAqZYMQs4auce8Zkb5Iwh48JNa_tVKk-vfyubC5ISD4I9m63RcSECo2PM9xVl1Vc1lcUWyLbjgPpbQ1FG61qRtXW7kVaApVtuUoufIIjg-CvXc-BuvjWDcCbT8qWdNY3N6hx8HOIskLfk7_-9lR4ef8BtbB_FyXodD9mzgcegNe-j4vNd3q3Gio3LieyTrzw9o3DdbIxA56ityLzSBwR4I83NDUMCbKkrtxCMSfIYm2esM8P9WExzodGLJx6HCYP0atNDWuW7F_vM9abjZY9nRSjHFPeKfPVs9PxeipyaMygRy_wBSIdBdrcy-2fLl6zKEcx3hJfbq8yHcUQk_gv0n3em1fP5_Q5F17xkDG0LtQK-UyLejgSWRp6xX2V7aznoGlwv_yN_cphci00Rn2Q6JQnEX8RNS9bAlgqTH-RXO7NS95p-y1vCNx7qeUWIQsgIAr1dRvzJyx-1vjJTZ47QNo1rDom40zCXAXs5dug3tcfvtipCtwcE2APiIYCMLkYFm47Xtf38cZQtuNVocPsa0ffmCfDzYReur7cqcTk4TBag-l5oI87JmiyOGRA41DyQpll-36OvHm9vWg0WtXmXL-VaOKQMuZO6CBQQQFMnPAZq7FVuN6EACsgnnnUKABRglRWrBwQT8emmbsqs4m9kWjj8vuhQURONmFlcOti31TkrcUnGZl2HqemihBc6UL9ETb90CvHyak-AXu3NuZt1d35dbUEINs31vp0l6K3WIW2TixpcPkk75Ppulnb9TGl01nQzAxcZ_WsF2EDx_fqHrj7Hheod7Nf4RBjFA-v2Cf8z0NPCfbjifGPIHjxVEuCIHIxCahNHczBfES-7koFHT8tp-64eVNIbF79ZdzE7sMAj9adjc1nF6dWYEnt7NHvIM8vw2gRvG0RhOlZZam1shd32WW2K9HRVaGC2g0QU9eX5rnLGVPf78azvYQClW24NnGXY91gfxLTPl6S5v7vh3PEadEUcfc1DCSmawA5LUb8FRXKUQt_z4tXZ1qWY84ssJIU0uWvOLWY7wKeoVrwjw-HftvANi0e6gmC9I7KmjvKQ4ZKpAhQV48Bl_HSzG1hwsXD5w7o2R658q0f1ALothbh_Ehg41dF8e5H4u9XXwqbwgVsRF4CIVpr0qEUMIBw_Ky5EcgrNNOcpZeUYV2DtkejNJR4BOT_FQ_JsrDghYXhJSczD4h_pHyV5DoK4ipVyoshBa0vBhe8xng7OpKsQBelIRd1nY1OqlyJ52YgDw6kZGiNZpE2U7Bnq3sncgdHiFx8eDyFqyBQ3hYOD3vToxcSHlcA6Ccp_YVmm7hpsBIrE7QUYEec1z-RJcG-Pfa5VrbpTbuPVk4_63H-Gowb96mvmhGwa0Phwm0sqTekA6IFbjRFHmABWRugYf7Y8U5ar1qexPHxIIIOTFKYptQQkD6G5HkM7UQbSowpBdGp_VhyRs2rZDZFhxhvzwpRcbkvWKprm9h2bKltanmUPrOzBaUi80CMOaosGKSg0V9VLY8DXh9-gguGZqq7gLaGBApjvhRi4gyxU75Vnb5XwXf5mhQqtNcPdwcPIHiBhyK0DCf6letq5AyMb1MwCiNz-s3gS5YlcF0kwhD_0r7NpLTzT602Pk9eL08ZAiZ9pBqlv4Gex7hAXXKcVQ-BKYSMVFB5TVy5RAnS0rXP4k69r62aLdxag7NhzTBkUDX5jLcE6WN-lycvbbYVSSnPXm1F5sCdtUcq8n-SKpGJKaMnPcYofG1xu0oXlXTe8MxXi5iNdE8K7LmWFSItyBKBFLRrd0yKeTrwbBGzPz1oOtjjN6r19cJWtWSIaSwJ29llacZP8NelrsXcLn8hUl9ltr2f3z2pHsMsLWzIWBfcMgNygBonMw20yZ1cKkkvHMEM8i0Z2IV2hw6xBvNzKXV9efqQydE6y1VGs8MsIHQQNoN0Oplb1e68Z5hwtIrihQZZ5DQ3D3a4CLgCBm88IsLt843F6IpwFRDPAxiUpAPBz0o8ViT-I0ukwcZCc5jSdm-yIH9388EhcYg1bH2fGlKtYoDO9hWPCRvLTOCP5EnyYLLQy0ljvRzvZ4Yy9faf
+          state: done
+        - type: tool-searchContent
+          toolCallId: call_1997d211d3684c37af93537459f9afb9
+          state: output-available
+          input:
+            query: OKC
+            limit: 50
+          output:
+            - path: /repository/README.md
+              properties: {}
+            - path: /repository/reports/okc/viktor-issues.md
+              properties:
+                type: Report
+                title: Viktor issues in OKC
+                description: Latest status of OKC issues assigned to Viktor.
+                tags:
+                  - okc
+                  - issues
+                  - viktor
+                  - report
+                generated:
+                  by: workflow:testje-iedere-dag:backend/default
+                  at: '2026-12-14T22:00:10.858Z'
+          callProviderMetadata: &ref_11
+            openai:
+              itemId: fc_0edaadf03009a97e016b35d35f2ba087d29aed7f5bdaa837b1
+          resultProviderMetadata: *ref_11
+        - type: tool-searchContent
+          toolCallId: call_75a18df1841644e7abac412122d95057
+          state: output-available
+          input:
+            query: Viktor
+            limit: 50
+          output:
+            - path: /repository/reports/okc/viktor-issues.md
+              properties:
+                type: Report
+                title: Viktor issues in OKC
+                description: Latest status of OKC issues assigned to Viktor.
+                tags:
+                  - okc
+                  - issues
+                  - viktor
+                  - report
+                generated:
+                  by: workflow:testje-iedere-dag:backend/default
+                  at: '2026-12-14T22:00:10.858Z'
+          callProviderMetadata: &ref_12
+            openai:
+              itemId: fc_0edaadf03009a97e016b35d35f2cbc87d2a6257a1b7047e53a
+          resultProviderMetadata: *ref_12
+        - type: tool-searchContent
+          toolCallId: call_2f312ef5d75747819521fa08ce7fa143
+          state: output-available
+          input:
+            query: issue
+            limit: 50
+          output:
+            - path: /repository/reports/okc/viktor-issues.md
+              properties:
+                type: Report
+                title: Viktor issues in OKC
+                description: Latest status of OKC issues assigned to Viktor.
+                tags:
+                  - okc
+                  - issues
+                  - viktor
+                  - report
+                generated:
+                  by: workflow:testje-iedere-dag:backend/default
+                  at: '2026-12-14T22:00:10.858Z'
+          callProviderMetadata: &ref_13
+            openai:
+              itemId: fc_0edaadf03009a97e016b35d35f2cbc87d2af971fac330252f9
+          resultProviderMetadata: *ref_13
+        - type: step-start
+        - type: reasoning
+          id: rs_0edaadf03009a97e016b35d360d3e887d2bac5b236a178b00f:0
+          text: ''
+          providerMetadata:
+            openai:
+              itemId: rs_0edaadf03009a97e016b35d360d3e887d2bac5b236a178b00f
+              reasoningEncryptedContent: gAAAAABrNdNiPPY_YbGkCe4D9VhZBCsFP-ecJ-OGyhomMuRXKepo3qsfMGszKUXg6UZlF6XijnJnjhxW79LhXXbVRVf2bZsY1oWIZh-rtiuNLNk8XDbQqhcAytJxfuJiA7mkWx3K4SlqLsfQt7KP94bxLyNax9Q_zJdJSmWeQzUK1pVHPkOvbVeshhVcfqSrwl7p1dJnjdJiJfjjigx_msJpdYZOXIy9aYY6HKtCJOprfaBoUT6TiksiG3f8t9tWPjpzkDtNFhTb5zr0tTlHse3jefuAk0KSWNdUgaJpDyXx3XUwMO3DTfgQjoe88ncexGTzZe7ADlaxPQHRcJ8lw_CSF_3DFE68mO5lmbYy69dKGXctV-_QgeL-XoiJMAA2vmR_osQeA6yFOIgEEAn5Elyi0cJOGvCBJahFu3MMqq7a-DB5QEtFI_OSDDhTWtBAJcq3FYRS8YuqB0je5NXlGSM1auybAhh08c6MueySLks3tXxT2Xr30hfRnf4XbOLzca8gSI_0xVoZjNUd-PGSi_KacowBR9VcYS2_ihWwCX175upA6xvjefZI0ctqXFA5wx1GqyJQ1NxkZYPzrf9KwJVLZnYNWZ5DKGC5atDNLB3zDomY0uNMhhZ-nZUFtdAIVJlDELGjCVgph9cGofmqpAXWTEIHnVHAmC1hPbos0CjRFsYshvJJkKTdQt5KZ2iJXVNlS2wdQRi7cLQaVjZV1IwP8X9iZRAy4n_HEGee23bk_5v4wKJgHeEJ5tqWk-YlYE2hUlvgYPMc3ebIVQwZyso0__nkiqe7SOD7bkoBBYaBZbrYCYQq_PPMLzF8accizO4Cuf_YZMPi1AHv-w6pAp3H57n5887eC1euTBZbmRE7rIndqg9pi1sPlKkjyPWWGHvWfo4PZz8Gp0L8vp-hFA1k75gjni3aT8ZPTBCrZkrLYNRuZ2QaYRaja4g1SUA7hD-gOJuRVSWg5qVu62G32W3V8HfvlquKb4nq8zssK3nIBUov811FGi79TBV4Yw0IQxU5tC8oUadNPRuQE4a6JqVBJWztp8DID0WDwkp0b5XWdPl23aYC7QLMWSosAh6gZ16XiWhavpk5XBaSJh0003pPJqQRbiCKg4b2t37h2P0UUmrCW7EinSKBukx3i2ODCllfMZ8F-G3e2o7RxcSHDf_o30rxqYg6gyHeJlxptbk8zb9m9uGkq2HsjMoC3pYQWggfFmc9_teEl7DF6SBwas9x_xDoxe-mWw1vU1uVStVFK2D-HAuvDjTBLHdwMqDmhQiHb6Udt-ATWBqLE4Lkc5XyG2YXyUdbG1cWKScWruoyQB388pNz_C4SdCj13uwm8KNIeXwNp0NxDbP_i2z4X0kax34PFpydqbtnwT0uPxNQQAfwcOjyE1uPIlfOgvG2eGrb8L9K-D2ToDsqSwMZ39dt8xuObiZPWMJqlvgBA3ntzcbirBXQZHXtbchmyrXTtCXtVCLP9FW3vmD01R9Cs7NFmw4mq4zlRMETWhGNx68mrRqGbeTRSD9oO3UQ3pj8yKusILnvKxyG79RlR-WcNH56uZqYzzT2bGNrpGDWCgWinnAGj7hL_pk_RXrTEFRKW1He-GllFfuJ7F2M9uzO4QGJAyUPIJLWZdlcZ3_8XMw1WjxrtOk_bdESu7B1XcXKDbynRC_wKngO2AOyM4EmR0VOcv5-aEpGVcRHew5rIpGE7VggNvtOgZsKaTYdrrhgYFyYrZwHM5NVrafQG1ljT86rcWgRgAz5oM2fvVRfd8swlbewEfBilxPO8r_5YnJKM4uIi9t68319xhlbBl-l5U3QT8H4ZQWzhbNbVjRPHgKCSX42AgDn1hMunB90Z-F9ZZfmf6Nss-RKlcCkC8fY1t7GZb1h0qH6V5iBys4AwGxrRu5dDGYbBpP7gJ9Td2vDyuveWQq18R6rIcgmWeYkpBvyH8f5RJ1LUJJeZSewnyLSKoSBJ_jdU1LBZWmZ1S9kqFz1ZNWZewdtjllrnfHpmPAYOVl0-g-xepi72sfoBLjAJqGAOqb4kpYahkH4V47WBlurgEXZrrVN9Hvj6tFWK0UwbLLVYXkDCUsQDb7S2PpjwhpGQliYTWyg664HM34VAMT2kDOWJdFvAkkJz0DiIjSvgRe1XV5PCSmtdVPzb0pxJCvXGrw6f1UnDEzySA0kl5TTuJ2BLCfbpdTBBuN5dJNHnn5eQu6UIv11r7tmdhTQVnTLiXdEMGMiIWX5YHC8AQndz7pFEIJSITy9PnkpkWd3mrWkY9RvMYV5nuhTm4d5NUMP-lp4OwcL2Sn4GbPhO_9Z0Z6mrsBhnMab7gkDjWlJCXc9nucWQpX0s5O134COD51QYqBW5XT4TrvNFyd_mDVc02p8dh5VL23dQUN4ESijAawsityXgMnhoztSMtMhDXH4TkaxqNEwyP36naE0NG2zJ6O4eON-oR_2w3jebwBRCvQC9oKNSi_cVALT6fNBmgKhDrPni7rms8ZDv_GY_HTprzBU8TKtdyZagR_S_3pCEC4i5tsyKSYpch5uTxKkV70kMXS_8JFRsULXxt_VvjhvbXm0ezI4Zo9pWt6lANkLCNLpxOx_PbdPSaP4YQ2uLJAmAcwOSSVMNac88xqELFjRMu7ovw1cf1ILyDtIQKmFh15I-XPUJuZrMHZlQhnsEdnaU5lv5NgztOf6oDd50cgFghu_8r1LtbBCkyCeZpVUuW_llvoosPdkKRP9zg6Tn7QkMj5T5VCMSmCqD17OOjr0Q-r2Zzg89O_OULKpWFy40nXG4bLtuIkiV9WDESvhTID6ah0gg7TwxRXerSTI3uFs2pgTpqEWAxuRY7AAJmpGkq6eBhGoOvLLhwDkTmcCL1oU45xaVRbwta_iBKr1cyXOkLwO0-HVTv5MN1v_xjALZMYSVt8pK5yUM6jZLOPdMXR6OxYrc4e1o9hcpUSktWFprXnUl1AmOCdxFC4dk05CB4_LqRFoCXU17DYJaAFMOMyZjY7g8YVvJsiL-inXweFDoa3E71CtHVepUvDXActOtgcMx6mwIXSb3nYVzc6T2UnjQ-qXtDWVPwVBq5b8OZE8PJZj6I-3aOV-pgR9hZQVF4-7yRRTg275Z_l3Mm8tzBh7vQs-k2gDELKQykg7u983NEvnYf7C7Wo9G02dRH0i6HcA4sKki8Xgb4fZ5EZaZ6rWBy4zHGbsggMYn1ljzPfFwoydwf7EfsQa_vLiT3clmTNly8LFf2VoGbbvI5fz0nLJDuyyK4tCOB2oHdeMc0ZvAm54JDH4t2950gTpsr117AvNIau24PI8mf9ALe4n7O7DRKuw_3aee9FFQCL1wX2YJ0NHhpiL_MHDMtFw_v1szDDSZOzjxqiAg_nNTJI0eBWQ_cm58sNjoBYzO7MdWBZy6cyirFoliT8JeEi8BmVZBrfsC_zT3f5tsjqgE08MtEEY4A0KCNKo-dqV3boJQgJNmcjQqruA8AtLJZAXSa4h_SMCAiTJq_eVS4dax_Mv_J83tr2gHThkKVLOmDUcPNB2qmyb0krtgsq6gD0oBU55CGIJTXPk0_bt7LjG1sVkiuWPT7ei0bEEdQQs8eQivlkc4vM9cQPAYXKFNp3jRmUYmnaq4qTaX44P_54JxqJWHiEWD6qbgjupSr-NuVDOUkY_9Uut4Bf9Fg_DdfxAetQ8N4yVPOLyb5bgjyHhASaevomV37BL7W_Ut2gwEgb3utUAxzlKpUZMSTSzRaFIfBak9HJrFtBsR216RtqYNR7M4_VIxvvd2lUCBOSlxgXH0-947mMMPQ4gpyF751PSUjWsr672fGDcNLc9SlA-ERenvL3LGWEl_KtaLx5AURGP_DcPZ8cef-cDaro5M9WEQAvM_EbaqtGZpwIYE9xA7crqA-LJnXY7xjM59P7CXvONtSpvSb_k1hzhp3LafTExqiFLqJdIFoz9VoI-LDOgYF5hASputQPtaNBfp26w1EAr8lkAYPs5U9zKag95fJLCk0o9DTzsz6utVOJdqqhQv8_5goDaBEE6JjMWpp0TS-yEX9Aq9WZm5njSOGvo-t7dPXt1niBsPAUO9TbMcjH2lnCyk-Hfjga37YESO2ohlXsPUw5AQUCTT03n
+          state: done
+        - type: tool-bash
+          toolCallId: call_ed8100dc560b4c049876aa32fb9c951b
+          state: output-available
+          input:
+            command: find . -maxdepth 3 -type f | sed 's#^./##' | sort | head -200
+            cwd: /repository
+          output:
+            stdout: |
+              README.md
+              reports/okc/viktor-issues.md
+              workflows/testje-iedere-dag.md
+            stderr: ''
+            exitCode: 0
+          callProviderMetadata: &ref_14
+            openai:
+              itemId: fc_0edaadf03009a97e016b35d362938087d288f45ab525c5dd3b
+          resultProviderMetadata: *ref_14
+        - type: step-start
+        - type: reasoning
+          id: rs_0edaadf03009a97e016b35d3640bbc87d2ad807ee33b482bf4:0
+          text: ''
+          providerMetadata:
+            openai:
+              itemId: rs_0edaadf03009a97e016b35d3640bbc87d2ad807ee33b482bf4
+              reasoningEncryptedContent: gAAAAABrNdNkotDNSL9BoJBBe-Wi9DocdTMRWAqd4sjrpJSSGJKK2J9z_vnTOg2OxwyjdCYgRP3D9LhTxhgtCDgHa65pDSa79lN5GrJV6e6PftJV03btkG3KHWZdQ04PoYoSdw0wmteGO3Q6mQlYWUcypL4enMvlHC5OR47CwlnqRFNjuFQWCE81Pt-IzePskfWo_hqS3GEKTG7HEdUHI01OlRhBmWMOeWcnm1aqSjxLz30PGPOgKnsZFA2gxHHYS3433v7M_klQ7p3ZajNLirEAzJWjppHqWrf-jXMbLtPm9l8XUpg2e-dYjhgEdfatEkds4PMeQyy8Eiak-kt3mDdRkWBW05vDl1tsmxrHTkTfgDY9oU9qZNznocT6FTY4AuhQ01xldxffkPXW03NrT05hTg6Yu2Z_z3Q_Ku7JZSggecl_1BbCwRb7hh8wIgMUgon4B7yVAH-auRbmvmHbdAZ3w4kGu8c9uQ1K5DY-Z43ki065psJhizsPuCy4JJ5VRIoWfvJZy7wbMiRNpzXDMBIMvyX3ZcuTDDQn684KvkmLW4cTLwv4dorMpsVAvokQxwE7NUKLlX7FZaCs9FEDRWL2cifcdMzEY4ZmglGExXMArXgOEOZHZ_hBmp1YXddzuhslT1_jixohRaYDxYuXoaFMtmEDSojD6TImbED_vyOJySpb4EPPJ1u-xEUjFZobi2Tvz46ORZAqZ0r-nRltGbcTmj6z1vJMoIcYQpOk6lY-SjWg-RDEu2dPj6lGhREYENzaMUpwKhvxesbNApi4HAEg9LuHaNbkNjGmQf63ZXnbT5oIVBVWkJXqpz3pDqzdUE_UaWtqyHF0PIVPiTZPrwc0lY2-eUmH8IxnJb0-E9DPYoxePhCglRSaJE4y-p2FnNmEcgyY9Fe1T5G2ShU9fPLOv7MEUT0XYS1nYrDogXpLQCc4HZfbQ5joJj0K8LmO2P_jdpJQhZ5mP5r-SlnCDWwdxVJsEbp6y7d3MUy_2x0ERT4JLKWZRVUPjrZ-m3k7DxylyQAxWDpTPzEpC3P2b8tCmLbZ1N3yf2wXU9QMPh1P2clfnLPLEjm6CHtosDjOwh8NDbPWHIenYHRDebW7G5fXI2-LHIc4xPU57NPZutPbQWvova5v1Ze5oazN54io55IfxQ6qSMqMRGcVeSbnUFVRdbDl4QILBpafZ6t0_PHDzMjdcrim1tQhPZ6VxQQbJmsNepoCD4k455ZLu4QarhrjRteH2-qtbR-ORSgq2Wvfq4ZYCzXA6cc_7DgwJSXmYabaPEOsvSgp8yQYFt9YaRQN7G4tS0qk9uPPtVMUdke4duUvRQGNDd2ZcWmFuGofV36C2g1_Y9nPfLtJcjzhhZxDEKmevgktCROWlYOdZffKA4BIzr4UYf-sZ1TspLxOtWgqiSRxravnSLBK_OHYJcw259Pj4PVQFUIUgx0zXTzqTfQUyW0DpQUR1Rk3SSTySuypx3yfIJB4shUJ_RDUPeWzh2lbRwDrViNF17atgPpy_9-uc0n7P-Scjoh_my7iPN_kFkSGJWcVdeb6ypix1jja6mAlbVd4wx5BIMAqaaIJmUu7e8SJZiITF1YHWl12o6H8PYVZt67jrBl4dSz19FjLufmQctysg_etRxx9GHykyMeXwZ3aPF_zy_wpWWQsb3mFCwuD-jNO5Pi1toP6mjvj65BlvOyMf67Bfr1jdOVt2jo26heoJ1ANTTIVxcDiHnK7Tk5jDkEcYkjTTvb5kfbVz1E7EcsmHl16QSWCrWAKbOYGiv3VfBejX8JkdREIJHWuG4EZQ4mD7GFGh22rnPHGJTpmoW3DdwGwuTaYJT6UlD7kVVxh8jbwxE314df5-zA2UUxZwqstfonYTLFwr-fscx3J2IwnqOPQKTlPbrMuM0qi5kJPp6OnS-dn-YykO16O6YcS-JWItOYvbsBDtOCW548doFDlv9YfwOPIq1mfbFjOjLLWGSenq46rc8S5uTPEHvoSI_M5MB7vaMfsqmR_XauiRlAq2I5bi80hPzmQukf5Zv2V4xQilViHGCfEaLu6CVyDx_ExV6ErCNiMuRvsaHGum8lXTOWu3JO6-7zDKGKFYcpOplersP6crP1uoEAfFjL1iRKqOtGXliEAexWyfApvj20ONdl5euYrEhUg_x9AG-v-5k_3a8W_C3ioXUYN_csHUUKREXNPGqWFK-Yn8tXpu0-jkTpY_u2eBvW3cD62Rjd9W16Tt4FjDwMGoLyQQaOLGnqS06IpqrgFUPXOuhA3Dx3bd3FGxdc91cuRbrHxYtsg7OX-P6L01GWaYKhMgFOe80Xo8lZHRX54V3L_FWpN_VKSoVBbiFsmcn68P6OqYIhoPWvEpushRKxqxxdtzaX27WnLWWyIVzPNkecVAz_gXW7SvFWajgBRC7fZ4P-_Vjzn_gjbBy9zW15BKZ3d9SbieuEL4h3ApcqDTYHYKGBZX5XtgpJ8LcqYIAd14FNR9JHTNqXATIRuusqIUI3yeM_vp2PDdg5ZCOpeVriOHpPRyZpLRhep8zmrvPONWmxUaK596sEZqsWSIqOXOZLARRXvWzqdkUicA081h2OE5SZ_d_2JxT2_U5Hb6vkFpyMqjHFCQLlm-yTjXvB7uxOMwLXCX3JLKmyHw7DKemdAfoN_drv-xEBfPIWiEVzXzUCFDkfz24tE-jhkjLvDnojlO4oPShGiGdgi5nZkrc8ilCAzn0DQLShpghsCrrxkZ0inxQZlfMldaBMa3IruqeucIzd606ZV-NplcxWswzDEaqMlxEoFTBTmtCzHzAMa5nTXGVkHDMoYexExQqi1DuTHXEFHROylnu5ojODwZYtJa5lfBvsonwyeirWToV2kiKw7fx2rzRPBIXY4u91L-eRu2imi6AvHH47P7ZeGX6YJ43A1bp0W_2c8r2a1BEOV4nwlknqh9JOCcCN_BfatzV5OMCkfy-GCjGhhJfOSP6vlVo4NrGUyWPbEfrU9eapz9Ypg16StDaqIoWYbzSCrFp4mU-LIzrxdy9zDgtRn8gGaTzEHgaFTaisxSy7RqzEdcOuf3dJ_FHvKlrC7Skk8d_S5eWcozUtADBPItz8XUZsasr-6PlrIo9uphtNwM3Fsz9eVsyYh3yjqJa2g19f3rE4d2hK2F_Juyl_yFn_8v6T691Cyr17bUyZHZoJLdA9zjU8-6yQb07s4MRfrr92pYuioMzC_LaZk3eFoh_rZq3aUnPdRh3AZlMn_5FHLesjgQ1XrMPdDwTYk3zMQ7T85rbpBxmR9dXmQGSI1M5pwmDfpJuh7CQppox-XCfF7IlI3eWziv6pEM6YhOiHPQf8rSMvof3F4BEI3vVU4CXalq_8aKOLoyoRtdf5Pc1oSZbhy2DrOVcAzwI5fnn4f8NX8V_FUWh1obMVsD4wJOIVQTnRivtK5TfnoBVcjf_ecflc-DvDab2VoPOKFPlafhTorccKAU0yYeJu3BLscX4F-SjKvbr9nj9JVnTlWRgy-1laJZ6ODhFVS5ARL8Lz7Ii8UmQt4SIsqIxA4nyS5SgSfc4wncmsCzi6F2jd-DwHgYd-9qxXTHkIG6n7Ep7i9Dszoq2dWzJPiG1pMNhCKUyF4hDZfTSs2V-XxNB8FC3UIY7ywkrykq-w8_GKWc9FlUlbd2GFz8tbr3WVZX7ymLSpflc9_NCB7GnGxS-nFUi4izMK1gU1PvkeQ9WzQTLrjF5hCtOBZiRMk22vTFU6RFF9CKFZgxHxy5etIURw73Flnf-zQsWbN7A3GDu5q--Q0yoMJdasPa7uvQoVrf5cSi_S08lnklDfhtMvWeukgkPZoiTDsgxNJAfXmI6IeUVx0-F245QfAItQS1O5x
+          state: done
+        - type: tool-readFile
+          toolCallId: call_b1bbc7dc00b949698b6b1e24fce2b89c
+          state: output-available
+          input:
+            path: /repository/workflows/testje-iedere-dag.md
+          output:
+            type: text
+            value: >-
+              ---
+
+              title: testje iedere dag
+
+              description: Build a recurring report of OKC issues assigned to
+              Viktor.
+
+              on:
+                event: schedule
+                schedule: 0 * * * *
+              connectors:
+                bigquery: read
+              files:
+                '**': read-only
+                reports/okc/viktor-issues.md: read-write
+              ---
+
+
+              Create or update `reports/okc/viktor-issues.md` with a breakdown
+              of the issues assigned to Viktor in the OKC project.
+
+
+              Read the latest schedule context first. If the issue source,
+              project, or assignee cannot be identified from the repository or
+              the available BigQuery connection, leave the report unchanged and
+              note the blocker only if the file already exists.
+
+
+              When data is available, keep the report repeatable:
+
+              - update the existing report instead of creating a new file
+
+              - include the total issue count
+
+              - break the issues down by status, priority, and due date
+
+              - list each issue's key or title, status, priority, and a short
+              note
+
+              - call out blockers, overdue items, and anything newly changed
+              since the last run
+
+              - do not invent issue data
+          callProviderMetadata: &ref_15
+            openai:
+              itemId: fc_0edaadf03009a97e016b35d3643a4087d29ffafccc8b1e20b0
+          resultProviderMetadata: *ref_15
+        - type: step-start
+        - type: reasoning
+          id: rs_0edaadf03009a97e016b35d365573887d282a6648c27fdaa7a:0
+          text: >-
+            **Exploring schedule context**
+
+
+            I need to start by reading the latest schedule context, possibly
+            focusing on whether BigQuery has this information. It seems key to
+            identify the source, project, or assignee from the repository or
+            BigQuery. I suspect there's a relevant table in BigQuery that I need
+            to inspect. The user provided a schedule time, which might help in
+            pinpointing the source of any issues. I wonder if I can find the
+            project ID or dataset through a dataset listing. It feels like
+            there’s more to uncover!
+          providerMetadata:
+            openai:
+              itemId: rs_0edaadf03009a97e016b35d365573887d282a6648c27fdaa7a
+              reasoningEncryptedContent: gAAAAABrNdNoXNotzLOY-GlEr0ictXGnH0NeLQhbL5S72fYd_ekUXwSNubjigRo0tL3KfqjUJ2j1MQb4XHJYHd8cxbezumdHgyk9mXkoA7libKOKbpmmg1tXS8usA8h9FL5BWqfy9paFg4-bTOIf-LTl3xN5BnydhELAM6hbdGLbCut_CiM_NsW6hmgR3Unhzu3EKCCV1vQ1EJ57JYlOI9WE6oSXIeGmDK-nXbv-KEsk1M91SnkKfp-fgVJ3w1KvCsck3wnr8RAWr7qpVbeJLVINDkA8KBbpwrC3tqQs1nCGZx4Co4cRYzNq69tfBa7Y_9FqfkUwXq8E0tgkWrXUbVg6ucuitZoepts3AxV4mcft_8GsiGhjNKgGWRzGUePqoo9gCjLqOyWUGjtZ5SUiP8TxCUDXVNxTz9JorwJ4G59_rgZVkPDSumT3j-1h3jELroCDpeXbrQ3OBWoiaxIZIOazUJ-dcMyi6ko0k2X2oz4olMprAB-r5BG-96ks4tZ8o0sfosIvf5DDdpxQid5bMo36zan0r5gALDPsWViyr_ol62yh7EbzkwiPng7vpoEt_F9DwzIfcyJEjt_LDqLPwtyGeneG01uJcEoMKQTcgvG7OzDqGLFglF9TfXmcBpe0sK_JEngiOtu3TZ3GCErJfVmhL1J83FN1_4C7p-G2HOVJBwgDWGuNUbWXJ9vyQMkBi3gY4AYYUFPxeu6c_M2HEhmy8Y3w-LS2suIQVIib1Vo80t2CyuikHTHphuNuVCtrfrUmuVfitgGyDDVNZ6j2oYg4eblFLALo_lltP9SI8_kQtAVzNFXqQk6WaJgRRHi9OdY56NklCUBHUvPEom1wu-ktQdWc5BlWuuA1JA0-zfg9Nf-R-WbIhwARQg7jqXn8EON2QjbImrz47hBj1lhkD--QcTG-xrdbws2kO3TkY5lURnRiXH7Yp_tU-KmuJVpXn-xyDEzwygXJd_NDqYGZm77fwEfgpoExWXU_lHzBs6QYeiMmY3axNLnP_WteDClxcvIVay9DIzoa8R_r6GkBdcnZiFw6FbaJ5IQuBR3HIwQyWWxt-bET47VpScogzYwU4EeZqXQAhJMWNVpOQCaCka3xJRqCI-_XAheKi8_qZRDtbDV3FF5H9gqN9R8CdQybqoC1HInQ6D1hYVJOLc7QiM4o5BHFVkxvJyrVub3V6X_DpIfOgBo-6qZQ5epOGmbxRp-fxOEQMcuBrAngm5gWfcnoUTmFcf0Wr0VperER1d7v42-5gjPtNAklpB36aEJJayFlK9PrXJFIqsOzeqYMvjVc2oJaOH2QZMlUhnhX-SoVFa1BQ5XnUV-7Wy73QIUwKAr5Qv5UBVGwoil91bagVJC0rWGmr-XtVSyMC63F9DwEvf185Tak7ehrMmhti6yrwaAWJhg6z3jnbGvtpmZtzrwNukbELGGhABEoUQhofTe9X8chJ9fCpX04AZ-asgPEgTt8EmDoGHOUnA1Q2Prs_Pga7ZNhkfB7MOX8pB9biaEMN9ZkFQriyZxnC5CBy9PBLMsIolvXXgea7atv9QJlfiaMT3lOdlzUJWC38N45hUlMqiKsAOqhbqjYZBhiCFia3bMInWRJX8bdc0rjGI3fiPAMHbV2sQtsYvHW4X5MGGeDc1_qsjDcMOP91BDNxI03TlsYIDTWIfFH6qkMM3ohGS5wqs-Xo0NHh3A-pZoHjfGC64HinK8t1Oj20soqbRuej0BMJfTmAD9KzAEAU0zMvlDD8X52oMz41Tyolej4RX43og7o4J6EFG19l9DMjGz04qjCkHWvMgSu5LYg5L7Htl9hU_SdL9G6N3Q4JIowNKWR3aDQzOGyQVo_2egvzW7BC-I4RqmPR52fuHFXBN1oEiDXujOF61kF3FEJd73HgSgC0xvZtIhcVPTOc2r6i8QTpcP_3CSOZDgSI1JGkqWtMI9X7S5P-GYm97YrF-TtidMN19YOOBcc_iqttyZaApSVE3P6ML8_qvG-x-ApxSlKDeVaqs6ZziYzwp28LQ-W0HP_orJ_3suGZtZqvCwgkgAdfVyr1GbA4yaWEFVa3hZBoQAfWgXZIygKnBg8n1YDTi9KC8VsEnZAtsUm3r09k5TDqfHqELk00-BvRV9tF4vQWEzeZYKtoDb2Gdqo5yaCdnpJWwiC3LAbBixdVHK5rPdgwmfLnUUMUPN01ltUHrUzyGM57khaRl8mqwllTZGz91TfEyEyZZxBV4WIiEvlM93zEULyp0T1329M0Nwrjp7ie-fMo1bkRtcQFAFdgLkd0fbzNlzHtkHxyq4-0d_WYxMEcbzAhFig5NyHstECdhBHq_8zwmkfDAqd9wvyf-SlxSV_s10ixucPUdu03xjOnhqY_2OupvXXTN2RBayCaSBuME6m7dOqz4RpbLAVX9YxDvUHZqYG4nuZY2lGncNAtDzHeRXR6Fm0mG6ZgvDAAbr45I2JDtuJmGu1_k43GudqxlUrxPhnIaq0QrUATQsEkNg1ztwjNU6wxWo5oQeQYYlcNq0RwUSrnNxjIAI9b7-gEtW9Eu_CIvVOc28Oh0MqxM4X6lXOfBbegyrIN6SwO88gfWJOXh-C8bWfmcXCwyhFo6XE-Yg8W363RRQtfHP9dggB-nYsx2R7tHui9FjHXLfmeHyTVxFb2Xw5MC9LyYmPdwaMsBxgJJsS8S2ZOymI4EUzKyifsaXQbUaHyGmB_k-e2bW0SqDP9oVOfemIaJhf-p3kPZMQP9vyoRyU1yzcpKlv_a2SfuUhsEfL12yyxXk_SfOH_i4dYOZKX59bz8i_-Y25KDiWuffNqJgsDKigvzo3G9hNajbql9_dqp55vpMbieFhdPE_DOaMXygg0vi02cruHpOCyojBQDtzcYr3gyCml7h6qq94j-gcZUFObPuTzIiIo6_gAyE4eqVQtXAjDsPaGytPyo8ua5LCaB6hXGqR_JYaogOm4XoroK4WbMWovsz-YkPMY7NabV9cTql47hpRxxVwSW4ZvQoGoRwvPxksczI1V3MPM3PkJqwV0_wzi1iAn01kP4zIDPvjXR875qfn4UILJY0fETFNKP5OqHGSLe2sYUBcFaWHij0WztbEmpuWzPWM4MDoueZGzYkq7ZosUCH2dcrsJ07yvwGEg-jdX7xSS4vpmC22OdfaOplLXMQwQZU3u0CDibuqdc2spPZJT9pZThIWl--7CObM42RyAspk3_24cYzG7QbOGmpn1uAt8UMpd8229AKQtWfVwPAOwv7mZm11BbICsk5Pcr1zpaSJQQaq9TFo5UeaHsfguiX0OZZXINn0gV0x5H0OUlWN8YKelQmb49OM5rI8HPuXNwq-0uINaMy6omog91av7KPcvN2pVR9dlz8svstH7beiW0T_2PywyRWbZFAKSukDoq-tfuKCHXTBXDE1yDhCD9qPsjUQoPnPkNP-4UctY6J9dwP9_ZYNxH1Du7oCTQwNAVg0tojJsCCxP-okqy89kCgrdrqKJ7uVlOcY0DTrajp5jwt7yDPKr71cgqHffPttgi0RBg7W7w5zlFPeYXfSaUYsUlEAYC2lpw4EWUGQfoGo8_QvTQ9KXG4FPgP0KRaWlDZ9m1sXzHF6IQGq46rSspnyW2oDj6nDCNtt8DOYhsLov0hP3mERR8wYEVaKb3KSER9D_9-uaYLbv4m-fOfblBQK0i9yTEBbCXRozejfsNqXLsNkv0ehmQLApnVzlwMN8fwwfKGJGe-BKr9L2Wh1fGhnC_JceLVbtDd_u8XK8KQ7l5utAHa9BmQcnHnweZjdgLINCIMGchVQUs_0RX2lxAMOXJPDfpKyUGSYfZiQdRF2h1EYuvGbozXuPqRr9EA2KPs-r7xxgJa6lvd_UrJaebdJKGXDn-MiuiWPNFUdXqMP7wOPjd_98RJZorn-YX75QQXf908zslXx3qMAp-CDanZ3dMhAGv1VtUaM0EpM2mYidy47ImURkUKw31yNlfiRjcUxF4ceSXAWnXlXuhEcgyiSfRXOxUavkXNQO3hPIVO2f8bJENpgWOQQrXGAzO_4TGhE5jlJcZ8adgP0eLqmoQsiDAkuxCAyewxSFUtKg0i516ZCsKrDBCejE5t0Wr0uQ3g_FKmr4Er8FQMGHBAFPtkHzAQeUeAewYwk_-bWb5j5l77zRXyFSmphcrZplOakUFn0vEE2iIYujl05npw95PAfjoPfV0go0GFb2wDVDfBhPqsvbUmkOkOb2zsIKHuIBrfzS3n6JPhxsCidWXNhiVyK2fVQXspJRpkz-LIXi-jk-bgtdEFO9nnWc-c3aw80uYMBZeh2OpQw6ZrqqWk5U9DcEkzi_nXz40fowj26yKqXyHicXs6ccPYfWPjvgut6-k5Ev6SdXOwNxMIio8nK4dxQAWVvWhU9QL5Yie9pOM-lvNcgq86qp4xQapgwMVxJ5Odvil_PI7U6u1qhdYECp5oPH0pbIy4ai8YJWkQPspXfoexH5isntzF10WB0soJlYT8jgePc7HXwdEQfSDb2dw9OkCYaDo51JJXQ18AaRb-YzvGCC6mfutTOMRM-JwUZXbDUuSoqebkUY4QAVZrBUeVnkZpTwN2ja96vANL_nscbLQg9A-nDVjcd9dJLk6wJwXgf0-SkOTu58dRx2WOvfuehDIpUS0zAEquMisuHHMSbGRaihyy0qeYOpJjbgfzZdU7GS-02O7pmNw94KDL_urXJWvMfORv1URgvCknOYCBHIfE3UsWb3XLtLv6X2BN6SiU6UyLJIfxcxiNEdOx4-V2O0eINegH2O5kJ_SAqTDnNttTecfBc7MOvKTAgCpS5BObzw1Hcuvo9wo15l6E4xpsOstMGj7l1gAR0Gu1o7EkKHvdPszBvSP2hEKHWWkZ98SeESVb9M3v9qkw4uu1CL9RPamBPg7titymr-S_LGFhTuSS9w7G9wrSWgt_Zd8nZEWxF044wtnDbbtR72iyzDrSuRF23soYmX40vZc6v9ssXlafZ4r5uXog6D_dkuKRedO3kBYjaDkXXs_V0W8TTtm9WnsdiJZPSyoZACi7a650RXltXncuA1RrHYiuTofeCewIbiyPeqg-Dw35r_eO8wLWKg3ln81V08JdVFly9waBMT-trGkl6FO0BJIXnB_tfU_sfgo2JQ_H9LtdUm4N9Esp_3ER4YztFAyvpoxSID8LJQwZqk5WZ4cDrus6XZjmYEe7oKsC0CerD-FYZiCNuuHfPMnfvS529A1MrXOWtRT-c9clBmHC0pIkNAyOoUmdo9OOMVuZGZ5t07AnBP_1oy9kaLcYvdSKLrkoKxsMl41P8cjg8HvyllD7Mx6wRhqpt4YlSLhGa3_1YkmMLMRo_NHPfxEbhUISRigYQHe3rxVrx_WYAmDicAG_VFND0imc6pgtSbi3ed_nUT44Tod-fO4TSY07C8Et2MuUM_GwU8MFoKJamkc89ezuNtg_E0O0u0lI3PlzIYoXC0A9ISX_KM6zoc8OUTUYZY84hxrU3crxPUnSyp4uVsKbEgODyw0MS3eFYivaJi_kXmlOtG74HIyf7SeFo7q33-i_LzXTu9o-KB9stUJhzDIwKbnxVC5eZ5Uhr5b5T6PqXoDz_uBXTkk0toPDn9dRb9VRKsjoLRZ14oWIys-Y8rOVvRoeRsTHFH-e4FIAghomapy-jXGOEfnnRbuD30XuSWbesQs73tTj4a5DsxPql1icWlVSzCRGp5VhDjjZxABe0JhFGGticqDfBNezQNGlFa9gyp2gXhsaNjPsVTH2MhjdQuiUqF4u16BTV3-DaESLJYLw6858PNpC2NoTxCL5kF-u6x2UxM5Hgg5Zt1_YWnSL9q54H3latgAG6ghwC70D2Sk3c8NwkB-AAV_eNQlwMnFerVYMTzIXELFjZQQTqJ0wxu2aGYfcFmDGC4TUbWvqMg5GuWJsvaIYi_db4kmWw9hs1neYzxhTFozyI1Q0lsos2kndqQyTeDYFqrU_IeITo
+          state: done
+        - type: tool-searchContent
+          toolCallId: call_80ceeb74ad6f435b9986c54697551e1b
+          state: output-available
+          input:
+            query: projectId
+            limit: 20
+          output: []
+          callProviderMetadata: &ref_16
+            openai:
+              itemId: fc_0edaadf03009a97e016b35d368684887d296389648f3a807c3
+          resultProviderMetadata: *ref_16
+        - type: tool-searchContent
+          toolCallId: call_3f1c67709fb34a238774093773a373d0
+          state: output-available
+          input:
+            query: BigQuery
+            limit: 20
+          output:
+            - path: /repository/reports/okc/viktor-issues.md
+              properties:
+                type: Report
+                title: Viktor issues in OKC
+                description: Latest status of OKC issues assigned to Viktor.
+                tags:
+                  - okc
+                  - issues
+                  - viktor
+                  - report
+                generated:
+                  by: workflow:testje-iedere-dag:backend/default
+                  at: '2026-12-14T22:00:10.858Z'
+          callProviderMetadata: &ref_17
+            openai:
+              itemId: fc_0edaadf03009a97e016b35d368690887d2b44de803396daf21
+          resultProviderMetadata: *ref_17
+        - type: tool-searchContent
+          toolCallId: call_3fc4ad10a1ac48a3831acb585489f2b1
+          state: output-available
+          input:
+            query: dataset
+            limit: 20
+          output: []
+          callProviderMetadata: &ref_18
+            openai:
+              itemId: fc_0edaadf03009a97e016b35d368690887d28f2037d20662de8a
+          resultProviderMetadata: *ref_18
+        - type: step-start
+        - type: reasoning
+          id: rs_0edaadf03009a97e016b35d36a23d887d294f4510460a62ad4:0
+          text: >-
+            **Understanding project ID issue**
+
+
+            I need to use the connection tool to run a read-only SQL command,
+            but I’m stuck on finding the project ID. It seems like there’s none
+            directly visible in the repository, so can I search for it in hidden
+            files? There are only a few files. I might also look into the
+            workflow environment, but it doesn’t seem exposed. Since the user
+            wants the latest schedule context, I can’t identify the project or
+            assignee in the repository, so I should leave the report unchanged.
+          providerMetadata:
+            openai:
+              itemId: rs_0edaadf03009a97e016b35d36a23d887d294f4510460a62ad4
+          state: done
+        - type: reasoning
+          id: rs_0edaadf03009a97e016b35d36a23d887d294f4510460a62ad4:1
+          text: >-
+            **Exploring project identification**
+
+
+            I’m considering whether I should test the BigQuery connection with a
+            likely project, but without the project ID, that feels impossible. I
+            wonder if there’s any connection metadata available, yet I can't
+            find anything useful. Maybe I should check if BigQuery has a project
+            named after the repository, though I don’t know if that exists.
+            Since the existing report has already noted a blocker and hasn’t
+            changed, it seems acceptable to leave it as is, but I’m questioning
+            if a generated timestamp update is meaningful.
+          providerMetadata:
+            openai:
+              itemId: rs_0edaadf03009a97e016b35d36a23d887d294f4510460a62ad4
+          state: done
+        - type: reasoning
+          id: rs_0edaadf03009a97e016b35d36a23d887d294f4510460a62ad4:2
+          text: >-
+            **Finalizing report on blockers**
+
+
+            If the data isn't available, I’ll have to leave everything
+            unchanged, which means no file changes. I think I need to mention
+            the blocker in my final response. I’m also considering whether we
+            have the "latest schedule context" necessary. But I can’t find any
+            hidden files related to that; there are only three. I wonder if I
+            can check the source in the BigQuery connection, but it seems that’s
+            not helpful. I’ll summarize that the report remains unchanged and
+            the blocker is documented.
+          providerMetadata:
+            openai:
+              itemId: rs_0edaadf03009a97e016b35d36a23d887d294f4510460a62ad4
+              reasoningEncryptedContent: gAAAAABrNdNxzZIpWSXBeVvEhgdu1axDkPf-1ktA1jkMGKk_2Qon5lO1wHu8jOh7vVaUSbKDWod3JLbweeLXV8uPaOTqC1MTWmHFLltwO2D1kRjHwNGVboLfMxHzyfLjvvaADYwMTKILTgyk8YO2BRxP0DoiYrFOu-5JFC3kAWElvsdJZo9yNTuqc3oZ6wKA0edjbyiZCiDYftrqqPcTP3aR-9ILOWyWFNRpuSj82gmecamk5_6jpZRCdWwB_TQtV-9lfiCXvQSCot1yhfHL3ZOe5Ih3uJxsek27WGgjI8S55ixBqfGfNsnh0-CkwTfwAQ7JwWZPPxpyzvEFET7LvPS2-Be7ZpQ7_5lT1Vh-z7tQED5oHgFX9F14PnFqTSDs9kVAt5vqrgxD5e-HJ2ezR3USMFJBFcKSbCzOWK_17AxxUqChhTnu2R3hgCVMPfg-CXGYRqGfaxtiekvTznK_t46V-sBb0kKzAxzLb3AizMPqXNPhjKXYVz2uW14u5XlR_zBCuMH_gZG4si9Kpn_WbszLbyKL5W9NPnxLVrXVqX9mufJNR9_nftP5zXC55283SmUfocint4vF4agmkV2m1yJJ1VydbWrVIzEf6AnQ_2oqAnnotoXcJdeCRxh4O6wPTP65NWjJvK9xFLtMCe2eZG-oyLK465IFvO1JdvHAhJdFOi0Moqt-UGcscZCvYZW1WlYzs0bDpCOf4d2UTP7obnikLY_vgBm0ADNiUyKQ2oD7AzovX0Lxf2j_MvWdK6yJz_ARl3qeBrjwSlZ5AnF9c-3zpzMRwvTdeudysug9rOlSuD4x2uFAzAb2tv7bPUCLH6c2u98falS5H2TtbZzMj7RutD52JyAsKyQzCBXqh1YzebTyuos4iobSWzbwPomCPMX2Xa7aA-D8l1XxEso5-5qc7pksoeTPfGYfE1eTUqZbjaw123QLoHpwByQToWlEGFuHdQTrl1DVUJ73Jj0bUuvMhu4h1OHK_mvCBedYT9YDHOnfnx6PKmPJDy3werQ5mP44a9woi7aPozo7cx0bghVb3qxkP23mdkgFucCR1qfxf-YqKAdTchQwOEoFr_iF4i4e1Dc6eYDlTJlrKjbAw3ox1AjklC5TC9LAqwIE_102tO5RohDrMA9w8MD1LhGGDZhBZ8PvZJgRZgI3PLzvbIyHFW1dM5SKTXedO2ry2n9BXRGlwXUKUAlqnPfQIFw7ht4gXWMJeXkJWnUI49IZS50sJPVOns5jIMXFQ78qXWkWqyG-YOKktd2s-z2DX_d0WEFNXJwakoF0V86c0vPACFcxPUCqeLFyrIkO2sEPZADzqLN5dh7_WO43AH0qG50Vj-2f3OvFQL25HoJMrQlnOb_kaQdmex-bRm4ARNU3Ikntl7DrPNBVkZ8A4ZBiZD3SUhSO_pSR_MOsIRUB8x6v59syy2WlfdHyK9-5DLSiwTG1e7MLKySUx596276rbubLeSFj4Za5H6kNpc6Q5WoQ1Xo8o3uDD5nz8gV4Z1QD2j-09F-W9jBWwG7Ue1PRZeRDWKV3fbWka8GP4rHOuP_Whb2Rwx4hB7ZJlcle8WR4vxCkS0PP-F3Uo0UdpEO0xkyCpV-UA398QOpLKfG8sCTB1V-HtoRIGxyQwWakovTLXWtyGb3PWE4kMfDRMDu4XKMlq8ZtHG6OdEE5VLXShiWXvPgW27LkCPWGuRS2MtOLnDsl8uisoEpd8rBXi_sDhPgtVSzRN6xWPxB9C_4AIgiP_xzr7IjzrgDsqQjOm0Ill2PrpDnX5qObm2c6X1R2MAW-yz_-jpbz9Do1J_tITl524oXPFuS1V5N9H9BEwTpFNT0KCPvuG_bSbUCjvaP_s3zh67hfvkpGjmGsHW9kEBXGE_T0bvzqPgbabjW3GD169c4DHXLuyNNLlXrKTNN3GU3R0wBKKnuwXJM-UHpJYxD-fcWBU6EwUPhb8I9y4aUO6EWxZ2C-XiGs2EHk6s5z4ktWffg0NwptUFHUHZWhOy9has9M3fh1iUiKRuTC2r68tLStsOhBcPwRXnh-5hu5LuwbmWeOmt6BOUMn1ECKnlmEOtEbuHhBRjGSoXnyGaA73Jl_SRroro71znrtMLERor06Uhb7sdk6IPLerNTYSLSUpuA7brKG3wBvkyHs0I9QUEvPjCSjTgNc_wZsYpyxqBj-bywyzhQgpQZj4qZNG8Hav7HKSevUiyZC_m4bbRgnv-soc9zVrra5jpb2xopApXJHAuTHm7mcyyi0iVE3ufOzDVq4AGzhy-nbhdKaXzh7F3YWHtsFxjCPm-gDvqZSuXo0WXpOt0nGNnRs9o6vEhWDChPk00WvcQyQToDu-YuWqpO5sQMLHZcPGe2IDH-o6DSbiuAGEaWMRV_O_awq4Kyhr7yWoOLBk4fo2HnSgKdtgNjuKqDOR2GOWWiJdifZi_c_GzftRAu7m4jJVVC-vdVkazwX1MEriB3zP5ji76K8fslXfjS-mQJWu7UPTK04Qr2skUP18-lY_MGEcjQk376dLd4j0E-pNXkM3v9g6X0_S4t_MN8XwvruPI2VWI7VLikPXdKApIpJ5nq7bSrViGquHgzjToTJQATmlvj2rWmOSddO_6oOxe1PRJsnKovMnDLJJPnmvtoVwflh9QdxIA7bmiY2ZrfWS2pM7KobmHtIYcgVxxw4fvk6o7oidMDbN1FnUjzsRwe31dShZ--UeUPXRw8DscPhtb2bWJFjWwlf0bQpJMQ1rJZBX7vvF2mP9X6kbjaqYMiRYd47r-yc_KJRuOMte__FT3UZCWslMwj99nUsp-F5dIK9Yc2Frn4M7P_lQrwnkmqIVIq5nJHKHclpodEcf5pJryj13IDKBEGqY9Bpq-kHwCOGZqK-l3m3nOCsfuqV3kT_q1rqkPy36fi565blrYToUEwv8YeULt3R3K1ertWgBDB8ZM5pO7XSjMHmWgzWY-9WX2l-pAUMLSKGzYgKb1EP548fDt49XxP-Q87WZxDJZtH2LwCoa9K5ORpvBwJFsGw4eU8-fB589RwRUOs1WIY7ZDFsyxEBkAAzV6wb4N0UZMjrNlXKVRJMUjR62zwTJTBKuL8sMDFZyEgmrx-30PzkDSyDVnMdq2RUCXZbRHzGiMx7a7eq0NdX4DefbeeyuwD5Cg5iurq2MTT9an5V17M1BtuRAwmpDK7ceD98WaA_4eknyErUfy2tHstQr0SZo8ARf63b9itzH6TUizhdCM6uRbHP2M3uuzEBWyqePgya0fylXFFIgKmZu2rkR7m6FMdPHV-YHnjV79ExR2kOlrH1tb_K7SrUBBdr46rMaCZXBVz7qdIrNAyadtzGxCtPH7nYU3JUcrxZu-Z7YyIGu5yBmQgI0b_FCNklQgQFCv_pT0TbTUEDph5GiD_XcVKmp9R-D4JHDZ-ST1VIJg6IB1Q_w505TR2AOVzjGPLLbi6RsniVstReIezS7F5sof9NV-MvwCslgKTjf0liQM4QDEAXbK3ZSVw18lQnWh5sfxiWATiNYSUrKrviu2TO665kR_twI7WlO3FNqQ7Oofj6SJDKE0doH2l-5_JOvIPNipd-xuI4osxEyATC17fDY0N6-dhrU_ulDxJUVyUkJBKGljUGYWpTfYn8kFlp3zGZoimCgomNrGQnVOpBtGOqQbw2MMXOve3ztwjH2RvEH65B2Q8VcQgEhma6Wygzjg975Wf2S-aeMLgCUFVGdGRg7SW-qGevhDZkkS_A8WPISFtt0_-D2SC9tdUPbHpg0ZyCZec79ATHXqmASaxRfzPLM8qQ-PCGKOnrmEwikboDoroRb8bEBSy7P9HP3WVGTQSqsb9lJ9ZCQyXmAU0awUWPqa1cvgxVXwn2jkmnBHgMctMDyKVveBJVBXADMHCbL3IWH18W_SWRfoqPIqCR6JGCqPVcwD1jYXYSZUzIku_G6vOZ8XZJMVkp4Q7rWpqEEBoH1hzPlNtgADoRfIzoJV32gzaG8JlY7jyH4tUAbpq6Xw0Lhbruwx40owNGN30lurY_kVsahsGwk3336CP3zE0wcTlAIdD7qmInDxwg1vRddFAYQFQCx68FxElnzmwmKle24JN48hD7V9M-Mm8Xmn9O3iQsK988wcSIPERu9wFIDBjf_pL-UZr4E9ACyQUs1pLH9ZLdWSSCK6qBMfkk57tLj4I28jYKrVWhK2IRio0abWIK-k0SR_DXbV4njl0Pdqh1okNKmh7VbmJH0kesE7pl2_61ZGfQy9WWfB01xQ9ANugVO6rVVLJeZ5RGRNJN5jlG7kv8Fn9PTNKPQ892AjaJo7DAHvKlGyGBs7RKU2TYdiXmJZMC24LSsrKqZRtwQK-h_mnMLhEWQYRcLeegByuxFStQrPlvmLNn1IgTV3jZd1gAgzbyH9OLe6wWy4ZeCt6yJ-7MqjbuSjlRSEU_Fpt-GMpmkji9vnR2R3RFMFh6m62MxkMcqCk6TuJqpMIdLxc4ozkkcZFYORwiUKzFH9kKMvm3kAS1VP7sflL5-nFxAz9IE025_nwU3he1l-_Dyr36PcNVCOezfwapn3kHHrAeiYea1mAG0TuuOMYEdvI5sDLMm81uh3uFkA45WzVh3e70Z9z58KpMwm9Jx_EILc5zDMiSeyTeBCx8BkLVBs4hjnM0CMEdBAE2Z9ytNR4JZ0YMM61pfE6Ud2hsWVSOQxNlKyvBCFDCniqsjEpz5TCY2NOrnXUIMCVXq8RySgDLoWgsnMa-ukkS4SSH6erVNgd1sXYZXO90DESwOmc1XaNMomHv6LE8vQvtnqsLmjk1-vF6S4pwMQpIRtxJbRofdcFlGcRs5k4OyUampK92gxGFxf3jO-Ijvluha0Ca1U_jDikzJvYeYPb-KrwrU5EFSm6NKLldsXA7R0myOqfF_TlwcP828eH8y0IkO_aPtGO8IBMGnFhpQKImuM_ELkqC5BzX4_KnW14O-Rni0WN0phhgQH1uToktuYs7g9ybnzyjXmol8IT-Jy78TbG7G5QSmot5kcyx2n8wS4_yY_FVw0gakmHr8hRF5yhf8CQnUHjcGUCYEUc9B7eftrb0QMffU2fr5ws2fU5a4f5aNkZ6nzsaCEmfXoBpD0Xcc0lbQo-5-dg6cPzkmNFZpO31qx8Sagepxjw-aSHuvdEqHCyXL5dZhkpY-lWphySX5BMLN3Jo26vfrnvtICclQsuWMAaCyUG6Yfllcq6Fq6lPZs0zZTli5AUniHkZZD5J5IKeoz4h1M6L54xEHcKqM8KpObIw50rG91r7bUTAtxJ4LMN_C4O6cQDC8qIABkLplH8KdNFCYUt2Wy7p7_Z5KwaWSIybrkLhIr5tPZ6ZwxzPXIeYV6gXYTW1LSqMTt68xwTe8r2U_uQtQBalFKioj-vRQRomokADi_4wSZza2oXTBsNCbHw0mfFUDfR19VQqaw5nZljQQIPM1y2-aCv5wJS9Ud2pIr4bRjfrkWiT1hpEi3DkTZG1VygESWLACLEbrsyXf4WHykcdCS4OPlQzpFh3D6m99un-oM6EHwL-9H8KUmQtX1OLbPEGwZ4VADhR5RWVEOVeq3XBqsp3558M8cVRodgLzP2XWTLtZKBpXUZ1QY4kvor9fpctB6AHyHKyboRpwSYhgAGpAd1JpI8fI_bpmoxoA2Z--W-jZ4TrdbPrZq90rqfE1WwqTlnAjL5VacPMIqQRDcMK1roKFDEuuoNMjJlAqnpqXU581GMXfllm3-9ZFaWpS8Xq84RoAPtbNRj1rkrtrp_MWKtq6Rhs0MquZ8ppJxZI_c3deNiAn45d-p0ZeYQMZ8J5pP7vA2WnpqQVFYJ6rNwrZuDKQX_nYUO6Y9ln3qqHGVpoJFGkbLD8-Yb7CFA1I9Orx1Bmc7Agub-bfO2uzen6VIp8pCWvWZA9OslM4rb9HmSYmLbtYkqJDrAOmc3fOia7u_JsOR30AnYzhqtk1LeGXt22oXcAmnahM0bLltbE7GKjKpNh6OLq6BZ90VJbsWsujHIHFuLBeUOHU8k1FNG4nnJENxE7OY7Yv5tYd18AgJ0wLkeQN5Dd83406nugZ_npdSl6RzSIUvQWGTJ0S5_TfXssXpG2u3tlBSv27YFviKFHWf9ZjdBjFC60937xpjWno1Z5Q2C1qY7V773cOJMPQalnBBOvI-2E5agvUnRuYpVTk8Ha0i2VNBbaCBN86EdGYeDB6lf5X_BiPdGuiqKdj-Wz6gCkTnxG62Zr6a7aLdGKDC0LLnEzAkUZO0C4kbZNE1wqMU0wVqbCc9ZU1s09Mm3wNC1VDSIMAoBT3PQLmY-l8el5gapgxZgHpBT_J4Y0kVWldgHVVxVlk69-Cr5fY6KXm-Yi-tVOiQ_CL2smWyZOxXJAC7qjDmbhBVUJiZKyjHsM72l0N3OUx6aI7fhUCQWCE6z5dp3eeF8LH6uCv3rMPrZ5YNdp5GjFA6AmcojCB9R1N5qkni-q9oZvyHrKEdXLibT1Gec2hYdckLx74lkzMeguyqSLi8rcJdliKgzE7KBjuztTVuTYn9wQ_Yaa9E-_H3TTH7f7_5kHoTlL6K1sm9lXKsiIuA9_5Lp5qLKza2O0P0MwZ_RrdTuHWZJZHKcFPCuRayIH7txrwRsKz4up1OXtDyYvTTSweepxw7BX5gRs5uSGh8jbt71c6tur4qyj0ha6eTMflHw07eLchbioDBtNWjkftM5hj-zTvLT8lXMouRRS1SQyIdS4DyYyr35hSQYm_5rdFk4kaX7dw3EvBBzBdiZLduZv5oUT5O0AVDidWIMO2lHnHc7zwRubP6jHjtzXvS-1P2oXmofpWjzZHOIVbY44zCbAUX991CIxAh3AlZYQWqfdSIEoFtDAMLvp8HrehN9WdbqWm4iL8soRdoShTbDBIQrskau5nJ14k4Iapvtc3rAcwWCWQFcUklrcSFVQxsZ65nabV6EL7ifvKhzGVj3fm2_c3_S3EwGnrJpQ37cJGNLCLwu-lrtlmNu80qsbz2R2j47N43K5uxVA0IC3vgRXsFqplLSLD5gx0nFkAUncc6XRrm5ZzOZfMm9w_U5lvl4VjU6y3yjPcAip-Y9Q3Ytx0fpB9t6FDICaaRQHpCSganDDSir7iIEnA5n12BvW_gO7lo1Eie0VKBp-gJs0uXFEt2cyzK1hPLHdQXAxCPCQsDgPmG-jksm8it9SFBXlZRAcEiukB_V0aw1Gl19oq2qjwINeP-XEnmTd4Ve9K_izf0h6_Xk3AN70A7mWZrYudzisZqBhsCJMCOuSqCzScnQJXZn0scNfRzszMzeXI-720KTgplaQ0hdw8qo-dn2RqvMWgXFWg5HSk1OM0bgecnEZA2b0THm0DLmHWB9ln-fq9GWJafh62pateSGaJMsbaZ6z3LhXJcR2mTSubnL5SitXbmNfgWinSPF8MYKxLoMwrgDqOxpk6j8L-FUSeTZlPQLtgFl2ZSbB6zYctYBq7SYcqFhSZPjTnppo-IEuZCH_P_g_IVrWGd-8i5BzUfUGagioQAasxXTpoGWnswqqlUJYwaU62sha6JtPuQJdSy88ypK_ZwUuW86tswgaD6UDlvciY_azlnJNk3zSXFgbuRX6xsPmQXqpRYGKf-xT6TgpZNhwjiPUxpZ9_Vrhk4z8j8bm-eAyRHTTCAeiu9wxAlYaURnlE0cepdPHD7dFmJS5lDHOFD_JWbmUj8Y8dx6iaQ_wY8kSweqB9PB7xS3A2EMMB8RSEDoVhpE-3Jn8jnwuL0TWrxYxUutCeJ7he6I4-IL3uD3wtU5T2QNNlqVK6xY4uLFWi4QCRvIUBhgFd6oaK2emPmyAf1Y2MOjXwHBa1IEFfnQda6hM9bTzOIVzjQFzyMH-XMqiknSt4BAWYTkiTIxiPBN_1WbbszuVaFb8uGG6toQMLd2AT-W9zuw29EEP-c2_t_STJ5teFEHwyoXW_z45izsln1t7GDbfBuROzvs7TRy7_xeWWifTqn1hIUJpDbnirOa_0IRhUNp2EWoS0g8q1_qcf-4P94GeOATC9tsgyKwG0grIRM2D6iTS5W4irZKyFS3ozE-py71-KsGlTnV8wFrbgHIKj9G2L_ydxwzXO4Y5YyICpivteYrIApo_uwTA2sW1qdkOvMSpSSjk9p4hH412Ax3Q7MFFy1AE2Lx4jCbV6seBMm-vHIygEuPBlQVSf7CHsafvZ9LpcluHXWlAVUP8gpfMyNeOQuCUJBfGeBJTs8kSKZdYNhLTivJcSRrA3rUcbVZieTqlTIWqeL_-cIGWAn7ZenMWbJtxL2qlCCSXLqPyuV8DKI28fQXe-UoHfVD92YRut84U9SfAGfua_DE8WBSxBPb86cEm6dycms2cdIYsBAq1J_bEJkWdHyUZvsO4eIe70zu7mN17UFLdipSM66F1fveL4tkKptLGu6ygme3CwzkXlddGpbe4ug2v7uh489m90NcqPHf2G_zR7BbJQSnd87rIvmdyJg2CyJQWQ_9GjJoCJ-oGqDpHEfg6blhvHae2qCmjAsFiY4T8ot1rsz2R7GfWlFr5AbdOx4kkk1n5sr5ZTulxkcS0kxjhMZqUgzshGc9itBD2VotPlcCZjieUaQP_qyPT0SM_oRLcLRMrnoc2yPV-jfniqtQ9IV8HLPghLu8B6aQId2rEPKSE22U5LXzfayJstOVG2NxebJYWwg4iGUuyfBl0fDuOVQ3PUSLlrfXUmHlhj1iv4wfZRw4O01BZt3fN-Pz9azHIhvnex6R3ZHzEH7yi800o9ftVFE2dUdT0DdWVgJDPOhT7l-2uufqMSp7uBZVMO2YUyMZOLJ0BXp7rZRO24w030cnLkODISJvKyarkVKh4q9pCkupAcjiX_hDAZYSCcCujNXJnkaaG49f4_SvfHZ3a6nAi-1t45KePEE2HXnKuGU5Wx7fr43_IoukkwiZUMH9qkEHGeBamC4Em3R-EHVPVBB6cHwBJmfHdudWLneyabvTQ_Z7MzT9U9ShSAbjylCy9H9q1hH2su9nD5-dO_Y1rb_SO2bpVhOVNnlH9QK_OpnieT6APRQzbGuJGnZZI4sYTgCVi5uVxo2EVcPCN-5xy1gfq0hgE7Z3fXYo0Qdng-QJreAT6h2GpuVkOIMWsTw3yQjA3FTHpe0gVQJQSMJAR0WzfXA4I_gezKl4UYaJDzjlC2LTBT3k2ExXATKilM4BQoBOY1cYzkYsaRECGCGgGwMXExfCEjWZvGCKEFer1jx4FvoJEhX1hrU1cJdJ0vLHHssDJOdM_EkTtDv6_9CWIqRZq5Ml02iezq_LCi3mWMquv8WeJi9ikIE4mXRsGxiF7iZSdM6yD88bcO0uzn6Q4Fh4t_vNtqF4QozUljK4y8Feq9uXvKzF1xnwlJxfFLbxLuVEZB5Fia9hxC9TLXVAHSTNSeJS0adfLoDKeUNjkYWaLudN68gMkjzIN4A-fdj6nrn-KjBkWpMazu0_KzPnLX9bSkR5jZUggaIoNlbAN_T28ktgsLneyAtTSmiP9G0JLw_E7S1Jaiy8PkWzPU6nOcBK7Lc0-vJy1vjvC2FGL8lbfwRK4HkIc9gbllr4_qIGmj8UwI2x_kIQRSqt6r0N0OdpN7BpnjP7xKkwNV7bBMIjgjc1d6zbjFOnvD3DwZAx5h275dbW5TqTNPMvSI47KdFyKpswjJXtA2KgkTvaotATUw_M4XWUGHCoIH7seiSHiWc776mE6zGkJkugaRujYdlvQcxUU3Or3DsqU0mUd4vYnLE19c_CrBvfHWoSesXj4AQ7t-6FPXnL_-NU82eNNJXe-61ILiitTxfnPAmJbWEip6hatsYbxZvGWBe_pjtdcJFV_XywXb9dyg3g4f4fvkGuWtLJOqfnFEREUAdXvThrcYuWn16fiMQDh6-SxdfqSIYuKuycfqUS1TOfgk00Z5OY2Bkg6EZligcjWeKi9973PZJi1DFCsRiXoda4Pvqxd4fGeQZwAJlipJ9yS9bDjEuFMkt_hnDsv5UfdgYUq0UeOtMdQZ6VFdSwfBZm5RGxw3SjRF5OuRfLmEmPpDoJES1Sd_Wquj_6pvpNP7xURIJWXUqhEnZx_t-6zj8Gx79xW4ZbK4kTgoq4dA6fc_2NnmzSSAwi-pnSrYnu0FTNP8wdctEE4ifOpu8TJRc7T2WQKdYI_TavPo_o7MiCRx_L8Xr5RAn_KyU0_nVw922OGZSDhT_kY7wh7SSjeqYIXajWORs5u0iOcaycKiFPnqyrYAil-e8E5ndnV0fw-SZf6IilPMxUOA372BExG50EArEp6R9s5QeZPC5cPtAotUEDlK00IS03MMPTonxIENTB4TZjs4mxmkw5n_O_86PWj3pO8PILgGk6c8n9uIyiMxQXsIO6u0sR14xetIj449bi-GXf7jwdr6L5FS1RoFMG8fXOYR5o21yKeyVkLq4ymtegVbayam0AtI-b-llhXUqHbOiMTUWSSrLXWWw-_Gdaot5maOo1zRy6pEGhw0eP0gJr3To3woe1BY5MJ9qmyNhE7ggHYEroWdj55LVUlnqkm2-MkwU7vpbn0uBLSyPDXUubGFIu-RwaCdIgXLw11hwShV7DwdBKCUM3bKOkn58R6pY6c1xXlKK7Goz6w3nCqS2iGz3zVVR2L-63gnzrFoqak6ytg3HhlsK2VQPiZhcUhEEWKP3NXkQX4f2IQsiFOibCdZGQj1Dt0ilnNSB899Swt21-bwXLr8TlMO480kqGcJVTV6uS_iZ4RWioi2xGyEM8Cs_H0FxMF90ex_ThCmRFXIUge65vRiqZg1ol6uBRyzMu2aoogR_2HsuZ90mU29cLg2t9CGcjsKY8FayvzVmUSgANF-xS1qEeuSszMg-ZpBWXkkx90IFsoA9tVfHtqrvN5WFAoKCf_-rDiVDkf3pXWrVAYBxlLeS2vYFHbdyIv6Ocy_wNoZeCM3TtQMkqtsw9A6XrkO3eDlD1REiiMcFdrIhc51f4EKdRRFEycaBU=
+          state: done
+        - type: text
+          text: >-
+            I couldn’t identify the OKC issue source, project, or Viktor
+            assignee mapping from the repository or the available BigQuery
+            connection, so I left `reports/okc/viktor-issues.md` unchanged.
+
+
+            The existing report already documents this blocker, so no file
+            update was needed.
+          providerMetadata:
+            openai:
+              itemId: msg_0edaadf03009a97e016b35d371f00887d2ab417884358b7e9f
+              phase: final_answer
+          state: done
